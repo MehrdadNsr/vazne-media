@@ -6708,5 +6708,1655 @@
    "wger_exercise": null,
    "ai": false
   }
+ ],
+ "ex_plate_squat": [
+  {
+   "file": "ex/ex_plate_squat/1.webp",
+   "bytes": 14068,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_plate_squat/2.webp",
+   "bytes": 13556,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_plate_curl": [
+  {
+   "file": "ex/ex_plate_curl/1.webp",
+   "bytes": 14288,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_plate_curl/2.webp",
+   "bytes": 13976,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_plate_overhead_press": [
+  {
+   "file": "ex/ex_plate_overhead_press/1.webp",
+   "bytes": 12232,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_plate_overhead_press/2.webp",
+   "bytes": 13982,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_plate_overhead_triceps": [
+  {
+   "file": "ex/ex_plate_overhead_triceps/1.webp",
+   "bytes": 12760,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_plate_overhead_triceps/2.webp",
+   "bytes": 12268,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_plate_row": [
+  {
+   "file": "ex/ex_plate_row/1.webp",
+   "bytes": 16958,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_plate_row/2.webp",
+   "bytes": 15322,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_plate_rdl": [
+  {
+   "file": "ex/ex_plate_rdl/1.webp",
+   "bytes": 12792,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_plate_rdl/2.webp",
+   "bytes": 13168,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_plate_floor_press": [
+  {
+   "file": "ex/ex_plate_floor_press/1.webp",
+   "bytes": 16984,
+   "w": 720,
+   "h": 599,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_plate_floor_press/2.webp",
+   "bytes": 15946,
+   "w": 720,
+   "h": 599,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_db_floor_press": [
+  {
+   "file": "ex/ex_db_floor_press/1.webp",
+   "bytes": 17594,
+   "w": 720,
+   "h": 540,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_db_floor_press/2.webp",
+   "bytes": 16422,
+   "w": 720,
+   "h": 540,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_db_deadlift": [
+  {
+   "file": "ex/ex_db_deadlift/1.webp",
+   "bytes": 12848,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_db_deadlift/2.webp",
+   "bytes": 13754,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_db_calf_raise": [
+  {
+   "file": "ex/ex_db_calf_raise/1.webp",
+   "bytes": 12478,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_db_calf_raise/2.webp",
+   "bytes": 12560,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_bw_calf_raise": [
+  {
+   "file": "ex/ex_bw_calf_raise/1.webp",
+   "bytes": 12090,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_bw_calf_raise/2.webp",
+   "bytes": 12212,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_bw_single_leg_calf_raise": [
+  {
+   "file": "ex/ex_bw_single_leg_calf_raise/1.webp",
+   "bytes": 14378,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_bw_single_leg_calf_raise/2.webp",
+   "bytes": 14434,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_db_glute_bridge": [
+  {
+   "file": "ex/ex_db_glute_bridge/1.webp",
+   "bytes": 15314,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_db_glute_bridge/2.webp",
+   "bytes": 16130,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_db_leg_curl": [
+  {
+   "file": "ex/ex_db_leg_curl/1.webp",
+   "bytes": 14340,
+   "w": 720,
+   "h": 499,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_db_leg_curl/2.webp",
+   "bytes": 13814,
+   "w": 720,
+   "h": 499,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_bw_split_squat": [
+  {
+   "file": "ex/ex_bw_split_squat/1.webp",
+   "bytes": 15072,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_bw_split_squat/2.webp",
+   "bytes": 14636,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_bw_reverse_lunge": [
+  {
+   "file": "ex/ex_bw_reverse_lunge/1.webp",
+   "bytes": 12118,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_bw_reverse_lunge/2.webp",
+   "bytes": 13680,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_bw_bulgarian_split_squat": [
+  {
+   "file": "ex/ex_bw_bulgarian_split_squat/1.webp",
+   "bytes": 15558,
+   "w": 586,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_bw_bulgarian_split_squat/2.webp",
+   "bytes": 15460,
+   "w": 586,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_shrimp_squat": [
+  {
+   "file": "ex/ex_shrimp_squat/1.webp",
+   "bytes": 15164,
+   "w": 584,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_shrimp_squat/2.webp",
+   "bytes": 14962,
+   "w": 584,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_cossack_squat": [
+  {
+   "file": "ex/ex_cossack_squat/1.webp",
+   "bytes": 15864,
+   "w": 541,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_cossack_squat/2.webp",
+   "bytes": 14672,
+   "w": 541,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_bw_single_leg_hip_thrust": [
+  {
+   "file": "ex/ex_bw_single_leg_hip_thrust/1.webp",
+   "bytes": 15886,
+   "w": 720,
+   "h": 539,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_bw_single_leg_hip_thrust/2.webp",
+   "bytes": 17130,
+   "w": 720,
+   "h": 539,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_slider_leg_curl": [
+  {
+   "file": "ex/ex_slider_leg_curl/1.webp",
+   "bytes": 13554,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_slider_leg_curl/2.webp",
+   "bytes": 13020,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_elbow_drive_row": [
+  {
+   "file": "ex/ex_elbow_drive_row/1.webp",
+   "bytes": 13518,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_elbow_drive_row/2.webp",
+   "bytes": 13584,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_prone_snow_angel": [
+  {
+   "file": "ex/ex_prone_snow_angel/1.webp",
+   "bytes": 12746,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_prone_snow_angel/2.webp",
+   "bytes": 13770,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_prone_iyt_raise": [
+  {
+   "file": "ex/ex_prone_iyt_raise/1.webp",
+   "bytes": 13620,
+   "w": 720,
+   "h": 457,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_prone_iyt_raise/2.webp",
+   "bytes": 14212,
+   "w": 720,
+   "h": 457,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_prone_iyt_raise/3.webp",
+   "bytes": 14592,
+   "w": 720,
+   "h": 457,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_archer_push_up": [
+  {
+   "file": "ex/ex_archer_push_up/1.webp",
+   "bytes": 16470,
+   "w": 720,
+   "h": 537,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_archer_push_up/2.webp",
+   "bytes": 16650,
+   "w": 720,
+   "h": 537,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_hindu_push_up": [
+  {
+   "file": "ex/ex_hindu_push_up/1.webp",
+   "bytes": 15756,
+   "w": 720,
+   "h": 524,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_hindu_push_up/2.webp",
+   "bytes": 14798,
+   "w": 720,
+   "h": 524,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_bw_triceps_extension": [
+  {
+   "file": "ex/ex_bw_triceps_extension/1.webp",
+   "bytes": 17296,
+   "w": 720,
+   "h": 661,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_bw_triceps_extension/2.webp",
+   "bytes": 16098,
+   "w": 720,
+   "h": 661,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_wall_push_up": [
+  {
+   "file": "ex/ex_wall_push_up/1.webp",
+   "bytes": 12552,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_wall_push_up/2.webp",
+   "bytes": 12558,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_neck_isometric_hold": [
+  {
+   "file": "ex/ex_neck_isometric_hold/1.webp",
+   "bytes": 14108,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_neck_isometric_hold/2.webp",
+   "bytes": 14272,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_row": [
+  {
+   "file": "ex/ex_trx_row/1.webp",
+   "bytes": 14838,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_row/2.webp",
+   "bytes": 13902,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_biceps_curl": [
+  {
+   "file": "ex/ex_trx_biceps_curl/1.webp",
+   "bytes": 14268,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_biceps_curl/2.webp",
+   "bytes": 13510,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_face_pull": [
+  {
+   "file": "ex/ex_trx_face_pull/1.webp",
+   "bytes": 15066,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_face_pull/2.webp",
+   "bytes": 13542,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_y_fly": [
+  {
+   "file": "ex/ex_trx_y_fly/1.webp",
+   "bytes": 14396,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_y_fly/2.webp",
+   "bytes": 14272,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_t_fly": [
+  {
+   "file": "ex/ex_trx_t_fly/1.webp",
+   "bytes": 15874,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_t_fly/2.webp",
+   "bytes": 14910,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_chest_press": [
+  {
+   "file": "ex/ex_trx_chest_press/1.webp",
+   "bytes": 15834,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_chest_press/2.webp",
+   "bytes": 15598,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_triceps_extension": [
+  {
+   "file": "ex/ex_trx_triceps_extension/1.webp",
+   "bytes": 15864,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_triceps_extension/2.webp",
+   "bytes": 15786,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_fallout": [
+  {
+   "file": "ex/ex_trx_fallout/1.webp",
+   "bytes": 15832,
+   "w": 563,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_fallout/2.webp",
+   "bytes": 16564,
+   "w": 563,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_squat": [
+  {
+   "file": "ex/ex_trx_squat/1.webp",
+   "bytes": 13920,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_squat/2.webp",
+   "bytes": 14558,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_pistol_squat": [
+  {
+   "file": "ex/ex_trx_pistol_squat/1.webp",
+   "bytes": 14288,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_pistol_squat/2.webp",
+   "bytes": 14440,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_push_up": [
+  {
+   "file": "ex/ex_trx_push_up/1.webp",
+   "bytes": 14426,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_push_up/2.webp",
+   "bytes": 13970,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_knee_tuck": [
+  {
+   "file": "ex/ex_trx_knee_tuck/1.webp",
+   "bytes": 14014,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_knee_tuck/2.webp",
+   "bytes": 14544,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_pike": [
+  {
+   "file": "ex/ex_trx_pike/1.webp",
+   "bytes": 14174,
+   "w": 720,
+   "h": 478,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_pike/2.webp",
+   "bytes": 15236,
+   "w": 720,
+   "h": 478,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_oblique_crunch": [
+  {
+   "file": "ex/ex_trx_oblique_crunch/1.webp",
+   "bytes": 16788,
+   "w": 720,
+   "h": 519,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_oblique_crunch/2.webp",
+   "bytes": 18096,
+   "w": 720,
+   "h": 519,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_hamstring_curl": [
+  {
+   "file": "ex/ex_trx_hamstring_curl/1.webp",
+   "bytes": 14448,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_hamstring_curl/2.webp",
+   "bytes": 15014,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_trx_lunge": [
+  {
+   "file": "ex/ex_trx_lunge/1.webp",
+   "bytes": 15106,
+   "w": 608,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_trx_lunge/2.webp",
+   "bytes": 16930,
+   "w": 608,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_leg_throws": [
+  {
+   "file": "ex/ex_partner_leg_throws/1.webp",
+   "bytes": 16606,
+   "w": 720,
+   "h": 630,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_leg_throws/2.webp",
+   "bytes": 17518,
+   "w": 720,
+   "h": 630,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_nordic": [
+  {
+   "file": "ex/ex_partner_nordic/1.webp",
+   "bytes": 14946,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_nordic/2.webp",
+   "bytes": 15450,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_anchored_situp": [
+  {
+   "file": "ex/ex_partner_anchored_situp/1.webp",
+   "bytes": 15056,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_anchored_situp/2.webp",
+   "bytes": 14092,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_assisted_pullup": [
+  {
+   "file": "ex/ex_partner_assisted_pullup/1.webp",
+   "bytes": 17818,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_assisted_pullup/2.webp",
+   "bytes": 17208,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_towel_row": [
+  {
+   "file": "ex/ex_partner_towel_row/1.webp",
+   "bytes": 19484,
+   "w": 701,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_towel_row/2.webp",
+   "bytes": 18840,
+   "w": 701,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_manual_lateral_raise": [
+  {
+   "file": "ex/ex_partner_manual_lateral_raise/1.webp",
+   "bytes": 18710,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_manual_lateral_raise/2.webp",
+   "bytes": 18920,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_medball_situp_pass": [
+  {
+   "file": "ex/ex_partner_medball_situp_pass/1.webp",
+   "bytes": 15820,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_medball_situp_pass/2.webp",
+   "bytes": 14646,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_highfive_pushups": [
+  {
+   "file": "ex/ex_partner_highfive_pushups/1.webp",
+   "bytes": 13348,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_highfive_pushups/2.webp",
+   "bytes": 14076,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_wallsit_ball_pass": [
+  {
+   "file": "ex/ex_partner_wallsit_ball_pass/1.webp",
+   "bytes": 23418,
+   "w": 635,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_wallsit_ball_pass/2.webp",
+   "bytes": 22414,
+   "w": 635,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_wheelbarrow": [
+  {
+   "file": "ex/ex_partner_wheelbarrow/1.webp",
+   "bytes": 17438,
+   "w": 720,
+   "h": 612,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_wheelbarrow/2.webp",
+   "bytes": 16672,
+   "w": 720,
+   "h": 612,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_assisted_dip": [
+  {
+   "file": "ex/ex_partner_assisted_dip/1.webp",
+   "bytes": 18224,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_assisted_dip/2.webp",
+   "bytes": 17974,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_manual_squat": [
+  {
+   "file": "ex/ex_partner_manual_squat/1.webp",
+   "bytes": 17798,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_manual_squat/2.webp",
+   "bytes": 17916,
+   "w": 540,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_manual_chest_press": [
+  {
+   "file": "ex/ex_partner_manual_chest_press/1.webp",
+   "bytes": 21802,
+   "w": 695,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_manual_chest_press/2.webp",
+   "bytes": 20020,
+   "w": 695,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_plank_shoulder_tap": [
+  {
+   "file": "ex/ex_partner_plank_shoulder_tap/1.webp",
+   "bytes": 13794,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_plank_shoulder_tap/2.webp",
+   "bytes": 13134,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_russian_twist_pass": [
+  {
+   "file": "ex/ex_partner_russian_twist_pass/1.webp",
+   "bytes": 17906,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_russian_twist_pass/2.webp",
+   "bytes": 15994,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_wall_sit": [
+  {
+   "file": "ex/ex_partner_wall_sit/1.webp",
+   "bytes": 19214,
+   "w": 720,
+   "h": 672,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_wall_sit/2.webp",
+   "bytes": 18470,
+   "w": 720,
+   "h": 672,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_assisted_pistol": [
+  {
+   "file": "ex/ex_partner_assisted_pistol/1.webp",
+   "bytes": 19344,
+   "w": 552,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_assisted_pistol/2.webp",
+   "bytes": 19282,
+   "w": 552,
+   "h": 720,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
+ ],
+ "ex_partner_manual_leg_curl": [
+  {
+   "file": "ex/ex_partner_manual_leg_curl/1.webp",
+   "bytes": 13852,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  },
+  {
+   "file": "ex/ex_partner_manual_leg_curl/2.webp",
+   "bytes": 13998,
+   "w": 720,
+   "h": 450,
+   "author": "Vazne (3D render)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://github.com/MehrdadNsr/vazne-media",
+   "wger_exercise": null,
+   "ai": false
+  }
  ]
 }
