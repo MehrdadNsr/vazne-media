@@ -2,7 +2,7 @@
  "ex_chest_press_machine": [
   {
    "file": "ex/ex_chest_press_machine/figure.webp",
-   "bytes": 17156,
+   "bytes": 17068,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -75,7 +75,7 @@
  "ex_incline_db_press": [
   {
    "file": "ex/ex_incline_db_press/figure.webp",
-   "bytes": 17802,
+   "bytes": 18510,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -112,7 +112,7 @@
  "ex_cable_fly": [
   {
    "file": "ex/ex_cable_fly/figure.webp",
-   "bytes": 15324,
+   "bytes": 15390,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -173,7 +173,7 @@
  "ex_shoulder_press_machine": [
   {
    "file": "ex/ex_shoulder_press_machine/figure.webp",
-   "bytes": 21164,
+   "bytes": 21320,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -210,7 +210,7 @@
  "ex_biceps_cable_curl": [
   {
    "file": "ex/ex_biceps_cable_curl/figure.webp",
-   "bytes": 14984,
+   "bytes": 15050,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -247,7 +247,7 @@
  "ex_hack_squat": [
   {
    "file": "ex/ex_hack_squat/figure.webp",
-   "bytes": 16592,
+   "bytes": 16744,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -284,7 +284,7 @@
  "ex_rdl": [
   {
    "file": "ex/ex_rdl/figure.webp",
-   "bytes": 8742,
+   "bytes": 8856,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -309,7 +309,7 @@
  "ex_lying_leg_curl": [
   {
    "file": "ex/ex_lying_leg_curl/figure.webp",
-   "bytes": 15484,
+   "bytes": 15666,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -346,7 +346,7 @@
  "ex_seated_leg_curl": [
   {
    "file": "ex/ex_seated_leg_curl/figure.webp",
-   "bytes": 21342,
+   "bytes": 21346,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -383,7 +383,7 @@
  "ex_hanging_leg_raise": [
   {
    "file": "ex/ex_hanging_leg_raise/figure.webp",
-   "bytes": 7504,
+   "bytes": 7674,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -446,7 +446,7 @@
  "ex_back_extension": [
   {
    "file": "ex/ex_back_extension/figure.webp",
-   "bytes": 13936,
+   "bytes": 14130,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -483,7 +483,7 @@
  "ex_db_bench_press": [
   {
    "file": "ex/ex_db_bench_press/figure.webp",
-   "bytes": 17306,
+   "bytes": 17756,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -520,7 +520,7 @@
  "ex_hammer_curl": [
   {
    "file": "ex/ex_hammer_curl/figure.webp",
-   "bytes": 11430,
+   "bytes": 11476,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -557,7 +557,7 @@
  "ex_pallof_press": [
   {
    "file": "ex/ex_pallof_press/figure.webp",
-   "bytes": 15522,
+   "bytes": 15636,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -596,7 +596,7 @@
  "ex_plank": [
   {
    "file": "ex/ex_plank/figure.webp",
-   "bytes": 8146,
+   "bytes": 8222,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -621,7 +621,7 @@
  "ex_db_pullover": [
   {
    "file": "ex/ex_db_pullover/figure.webp",
-   "bytes": 14724,
+   "bytes": 14952,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -672,7 +672,7 @@
  "ex_db_lateral_raise": [
   {
    "file": "ex/ex_db_lateral_raise/figure.webp",
-   "bytes": 13380,
+   "bytes": 13456,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -709,7 +709,7 @@
  "ex_db_shrug": [
   {
    "file": "ex/ex_db_shrug/figure.webp",
-   "bytes": 12342,
+   "bytes": 12436,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -746,7 +746,7 @@
  "ex_bench_press_barbell": [
   {
    "file": "ex/ex_bench_press_barbell/figure.webp",
-   "bytes": 10618,
+   "bytes": 10738,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -783,7 +783,7 @@
  "ex_incline_bench_barbell": [
   {
    "file": "ex/ex_incline_bench_barbell/figure.webp",
-   "bytes": 12012,
+   "bytes": 12208,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -820,7 +820,7 @@
  "ex_decline_bench_barbell": [
   {
    "file": "ex/ex_decline_bench_barbell/figure.webp",
-   "bytes": 16186,
+   "bytes": 16298,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -857,7 +857,7 @@
  "ex_db_fly": [
   {
    "file": "ex/ex_db_fly/figure.webp",
-   "bytes": 10974,
+   "bytes": 11110,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -894,7 +894,7 @@
  "ex_pec_deck": [
   {
    "file": "ex/ex_pec_deck/figure.webp",
-   "bytes": 9356,
+   "bytes": 9418,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -931,7 +931,7 @@
  "ex_dips": [
   {
    "file": "ex/ex_dips/figure.webp",
-   "bytes": 10418,
+   "bytes": 10670,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -956,7 +956,7 @@
  "ex_pull_up": [
   {
    "file": "ex/ex_pull_up/figure.webp",
-   "bytes": 7832,
+   "bytes": 7936,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -981,7 +981,7 @@
  "ex_chin_up": [
   {
    "file": "ex/ex_chin_up/figure.webp",
-   "bytes": 7300,
+   "bytes": 7366,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1018,7 +1018,7 @@
  "ex_barbell_row": [
   {
    "file": "ex/ex_barbell_row/figure.webp",
-   "bytes": 10328,
+   "bytes": 10602,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1055,7 +1055,7 @@
  "ex_seated_cable_row": [
   {
    "file": "ex/ex_seated_cable_row/figure.webp",
-   "bytes": 17758,
+   "bytes": 17768,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1092,7 +1092,7 @@
  "ex_t_bar_row": [
   {
    "file": "ex/ex_t_bar_row/figure.webp",
-   "bytes": 11792,
+   "bytes": 11924,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1129,7 +1129,7 @@
  "ex_front_squat": [
   {
    "file": "ex/ex_front_squat/figure.webp",
-   "bytes": 7848,
+   "bytes": 7982,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1192,7 +1192,7 @@
  "ex_good_morning": [
   {
    "file": "ex/ex_good_morning/figure.webp",
-   "bytes": 8402,
+   "bytes": 8320,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1229,7 +1229,7 @@
  "ex_ohp_barbell": [
   {
    "file": "ex/ex_ohp_barbell/figure.webp",
-   "bytes": 10616,
+   "bytes": 10680,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1266,7 +1266,7 @@
  "ex_db_shoulder_press": [
   {
    "file": "ex/ex_db_shoulder_press/figure.webp",
-   "bytes": 13800,
+   "bytes": 13432,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1303,7 +1303,7 @@
  "ex_front_raise_db": [
   {
    "file": "ex/ex_front_raise_db/figure.webp",
-   "bytes": 11382,
+   "bytes": 11564,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1328,7 +1328,7 @@
  "ex_db_rear_delt_fly": [
   {
    "file": "ex/ex_db_rear_delt_fly/figure.webp",
-   "bytes": 11146,
+   "bytes": 11400,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1365,7 +1365,7 @@
  "ex_barbell_shrug": [
   {
    "file": "ex/ex_barbell_shrug/figure.webp",
-   "bytes": 10578,
+   "bytes": 10592,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1402,7 +1402,7 @@
  "ex_barbell_curl": [
   {
    "file": "ex/ex_barbell_curl/figure.webp",
-   "bytes": 9046,
+   "bytes": 9088,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1439,7 +1439,7 @@
  "ex_db_curl": [
   {
    "file": "ex/ex_db_curl/figure.webp",
-   "bytes": 11646,
+   "bytes": 11690,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1476,7 +1476,7 @@
  "ex_preacher_curl": [
   {
    "file": "ex/ex_preacher_curl/figure.webp",
-   "bytes": 16902,
+   "bytes": 17092,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1513,7 +1513,7 @@
  "ex_skull_crusher": [
   {
    "file": "ex/ex_skull_crusher/figure.webp",
-   "bytes": 13288,
+   "bytes": 13568,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1550,7 +1550,7 @@
  "ex_close_grip_bench": [
   {
    "file": "ex/ex_close_grip_bench/figure.webp",
-   "bytes": 9838,
+   "bytes": 10070,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1587,7 +1587,7 @@
  "ex_crunch": [
   {
    "file": "ex/ex_crunch/figure.webp",
-   "bytes": 10520,
+   "bytes": 10616,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1624,7 +1624,7 @@
  "ex_lying_leg_raise": [
   {
    "file": "ex/ex_lying_leg_raise/figure.webp",
-   "bytes": 9894,
+   "bytes": 9968,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1687,7 +1687,7 @@
  "ex_incline_crunch": [
   {
    "file": "ex/ex_incline_crunch/figure.webp",
-   "bytes": 17218,
+   "bytes": 17284,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1724,7 +1724,7 @@
  "ex_cable_hammer_curl": [
   {
    "file": "ex/ex_cable_hammer_curl/figure.webp",
-   "bytes": 15004,
+   "bytes": 15022,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1761,7 +1761,7 @@
  "ex_bench_dip": [
   {
    "file": "ex/ex_bench_dip/figure.webp",
-   "bytes": 14494,
+   "bytes": 14686,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1798,7 +1798,7 @@
  "ex_reverse_barbell_row": [
   {
    "file": "ex/ex_reverse_barbell_row/figure.webp",
-   "bytes": 9846,
+   "bytes": 9964,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1835,7 +1835,7 @@
  "ex_rack_pull": [
   {
    "file": "ex/ex_rack_pull/figure.webp",
-   "bytes": 11250,
+   "bytes": 11366,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1872,7 +1872,7 @@
  "ex_smith_incline_press": [
   {
    "file": "ex/ex_smith_incline_press/figure.webp",
-   "bytes": 14170,
+   "bytes": 14360,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -1909,7 +1909,7 @@
  "ex_db_upright_row": [
   {
    "file": "ex/ex_db_upright_row/figure.webp",
-   "bytes": 14088,
+   "bytes": 14276,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2000,7 +2000,7 @@
  "ex_smith_shoulder_press": [
   {
    "file": "ex/ex_smith_shoulder_press/figure.webp",
-   "bytes": 15494,
+   "bytes": 15560,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2051,7 +2051,7 @@
  "ex_box_squat": [
   {
    "file": "ex/ex_box_squat/figure.webp",
-   "bytes": 8686,
+   "bytes": 8764,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2104,7 +2104,7 @@
  "ex_jumping_jacks": [
   {
    "file": "ex/ex_jumping_jacks/figure.webp",
-   "bytes": 10790,
+   "bytes": 10892,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2143,7 +2143,7 @@
  "ex_pike_push_up": [
   {
    "file": "ex/ex_pike_push_up/figure.webp",
-   "bytes": 12636,
+   "bytes": 12750,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2168,7 +2168,7 @@
  "ex_bodyweight_squat": [
   {
    "file": "ex/ex_bodyweight_squat/figure.webp",
-   "bytes": 11880,
+   "bytes": 12146,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2193,7 +2193,7 @@
  "ex_db_row_single": [
   {
    "file": "ex/ex_db_row_single/figure.webp",
-   "bytes": 12736,
+   "bytes": 12894,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2242,7 +2242,7 @@
  "ex_lat_pulldown_wide": [
   {
    "file": "ex/ex_lat_pulldown_wide/figure.webp",
-   "bytes": 13720,
+   "bytes": 13896,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2291,7 +2291,7 @@
  "ex_cable_pullover": [
   {
    "file": "ex/ex_cable_pullover/figure.webp",
-   "bytes": 16396,
+   "bytes": 16452,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2340,7 +2340,7 @@
  "ex_cable_lateral_raise": [
   {
    "file": "ex/ex_cable_lateral_raise/figure.webp",
-   "bytes": 16956,
+   "bytes": 17006,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2365,7 +2365,7 @@
  "ex_face_pull": [
   {
    "file": "ex/ex_face_pull/figure.webp",
-   "bytes": 16456,
+   "bytes": 16484,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2414,7 +2414,7 @@
  "ex_triceps_rope_pushdown": [
   {
    "file": "ex/ex_triceps_rope_pushdown/figure.webp",
-   "bytes": 16068,
+   "bytes": 16192,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2463,7 +2463,7 @@
  "ex_cable_crunch": [
   {
    "file": "ex/ex_cable_crunch/figure.webp",
-   "bytes": 15692,
+   "bytes": 15672,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2488,7 +2488,7 @@
  "ex_wrist_curl_db": [
   {
    "file": "ex/ex_wrist_curl_db/figure.webp",
-   "bytes": 16754,
+   "bytes": 17042,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2589,7 +2589,7 @@
  "ex_leg_press": [
   {
    "file": "ex/ex_leg_press/figure.webp",
-   "bytes": 19096,
+   "bytes": 19226,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2638,7 +2638,7 @@
  "ex_calf_press_leg_press": [
   {
    "file": "ex/ex_calf_press_leg_press/figure.webp",
-   "bytes": 19930,
+   "bytes": 20260,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2675,7 +2675,7 @@
  "ex_leg_extension": [
   {
    "file": "ex/ex_leg_extension/figure.webp",
-   "bytes": 16338,
+   "bytes": 16348,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2724,7 +2724,7 @@
  "ex_bulgarian_split_squat": [
   {
    "file": "ex/ex_bulgarian_split_squat/figure.webp",
-   "bytes": 12716,
+   "bytes": 13050,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2773,7 +2773,7 @@
  "ex_hip_thrust": [
   {
    "file": "ex/ex_hip_thrust/figure.webp",
-   "bytes": 12508,
+   "bytes": 12732,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2822,7 +2822,7 @@
  "ex_farmers_walk": [
   {
    "file": "ex/ex_farmers_walk/figure.webp",
-   "bytes": 13122,
+   "bytes": 13130,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2871,7 +2871,7 @@
  "ex_triceps_overhead_cable": [
   {
    "file": "ex/ex_triceps_overhead_cable/figure.webp",
-   "bytes": 9580,
+   "bytes": 9664,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -2920,7 +2920,7 @@
  "ex_seated_calf_raise": [
   {
    "file": "ex/ex_seated_calf_raise/figure.webp",
-   "bytes": 13960,
+   "bytes": 14072,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3021,7 +3021,7 @@
  "ex_chest_supported_db_row": [
   {
    "file": "ex/ex_chest_supported_db_row/figure.webp",
-   "bytes": 15074,
+   "bytes": 15194,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3070,7 +3070,7 @@
  "ex_machine_crunch": [
   {
    "file": "ex/ex_machine_crunch/figure.webp",
-   "bytes": 16550,
+   "bytes": 16570,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3133,7 +3133,7 @@
  "ex_incline_db_fly": [
   {
    "file": "ex/ex_incline_db_fly/figure.webp",
-   "bytes": 12790,
+   "bytes": 13064,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3182,7 +3182,7 @@
  "ex_push_up": [
   {
    "file": "ex/ex_push_up/figure.webp",
-   "bytes": 9112,
+   "bytes": 9214,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3269,7 +3269,7 @@
  "ex_deadlift": [
   {
    "file": "ex/ex_deadlift/figure.webp",
-   "bytes": 10598,
+   "bytes": 10714,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3318,7 +3318,7 @@
  "ex_back_squat": [
   {
    "file": "ex/ex_back_squat/figure.webp",
-   "bytes": 8664,
+   "bytes": 8814,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3355,7 +3355,7 @@
  "ex_goblet_squat": [
   {
    "file": "ex/ex_goblet_squat/figure.webp",
-   "bytes": 12932,
+   "bytes": 13262,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3404,7 +3404,7 @@
  "ex_standing_calf_raise": [
   {
    "file": "ex/ex_standing_calf_raise/figure.webp",
-   "bytes": 14810,
+   "bytes": 14850,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3453,7 +3453,7 @@
  "ex_hip_abduction": [
   {
    "file": "ex/ex_hip_abduction/figure.webp",
-   "bytes": 11824,
+   "bytes": 11986,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3502,7 +3502,7 @@
  "ex_glute_kickback_cable": [
   {
    "file": "ex/ex_glute_kickback_cable/figure.webp",
-   "bytes": 15696,
+   "bytes": 15774,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3551,7 +3551,7 @@
  "ex_arnold_press": [
   {
    "file": "ex/ex_arnold_press/figure.webp",
-   "bytes": 11046,
+   "bytes": 11118,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3600,7 +3600,7 @@
  "ex_upright_row": [
   {
    "file": "ex/ex_upright_row/figure.webp",
-   "bytes": 10576,
+   "bytes": 10684,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3625,7 +3625,7 @@
  "ex_reverse_pec_deck": [
   {
    "file": "ex/ex_reverse_pec_deck/figure.webp",
-   "bytes": 15800,
+   "bytes": 15864,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3674,7 +3674,7 @@
  "ex_triceps_pushdown_bar": [
   {
    "file": "ex/ex_triceps_pushdown_bar/figure.webp",
-   "bytes": 15508,
+   "bytes": 15592,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3723,7 +3723,7 @@
  "ex_db_kickback": [
   {
    "file": "ex/ex_db_kickback/figure.webp",
-   "bytes": 13740,
+   "bytes": 13722,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3810,7 +3810,7 @@
  "ex_side_plank": [
   {
    "file": "ex/ex_side_plank/figure.webp",
-   "bytes": 12208,
+   "bytes": 12442,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3859,7 +3859,7 @@
  "ex_db_overhead_triceps": [
   {
    "file": "ex/ex_db_overhead_triceps/figure.webp",
-   "bytes": 12972,
+   "bytes": 13116,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3908,7 +3908,7 @@
  "ex_diamond_push_up": [
   {
    "file": "ex/ex_diamond_push_up/figure.webp",
-   "bytes": 8820,
+   "bytes": 8914,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -3957,7 +3957,7 @@
  "ex_wide_push_up": [
   {
    "file": "ex/ex_wide_push_up/figure.webp",
-   "bytes": 8752,
+   "bytes": 8976,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4006,7 +4006,7 @@
  "ex_decline_push_up": [
   {
    "file": "ex/ex_decline_push_up/figure.webp",
-   "bytes": 10252,
+   "bytes": 10310,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4031,7 +4031,7 @@
  "ex_incline_push_up": [
   {
    "file": "ex/ex_incline_push_up/figure.webp",
-   "bytes": 9256,
+   "bytes": 9386,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4056,7 +4056,7 @@
  "ex_knee_push_up": [
   {
    "file": "ex/ex_knee_push_up/figure.webp",
-   "bytes": 9804,
+   "bytes": 9932,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4081,7 +4081,7 @@
  "ex_floor_press": [
   {
    "file": "ex/ex_floor_press/figure.webp",
-   "bytes": 12056,
+   "bytes": 12156,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4130,7 +4130,7 @@
  "ex_decline_db_press": [
   {
    "file": "ex/ex_decline_db_press/figure.webp",
-   "bytes": 16728,
+   "bytes": 16804,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4255,7 +4255,7 @@
  "ex_machine_incline_press": [
   {
    "file": "ex/ex_machine_incline_press/figure.webp",
-   "bytes": 17706,
+   "bytes": 17972,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4280,7 +4280,7 @@
  "ex_single_arm_cable_press": [
   {
    "file": "ex/ex_single_arm_cable_press/figure.webp",
-   "bytes": 9952,
+   "bytes": 9820,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4305,7 +4305,7 @@
  "ex_landmine_press": [
   {
    "file": "ex/ex_landmine_press/figure.webp",
-   "bytes": 10362,
+   "bytes": 10606,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4358,7 +4358,7 @@
  "ex_barbell_front_raise": [
   {
    "file": "ex/ex_barbell_front_raise/figure.webp",
-   "bytes": 9070,
+   "bytes": 9078,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4383,7 +4383,7 @@
  "ex_plate_front_raise": [
   {
    "file": "ex/ex_plate_front_raise/figure.webp",
-   "bytes": 11276,
+   "bytes": 11370,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4432,7 +4432,7 @@
  "ex_cable_front_raise": [
   {
    "file": "ex/ex_cable_front_raise/figure.webp",
-   "bytes": 9576,
+   "bytes": 9790,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4457,7 +4457,7 @@
  "ex_lateral_raise_machine": [
   {
    "file": "ex/ex_lateral_raise_machine/figure.webp",
-   "bytes": 11474,
+   "bytes": 11524,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4496,7 +4496,7 @@
  "ex_cable_upright_row": [
   {
    "file": "ex/ex_cable_upright_row/figure.webp",
-   "bytes": 16314,
+   "bytes": 16358,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4535,7 +4535,7 @@
  "ex_cable_external_rotation": [
   {
    "file": "ex/ex_cable_external_rotation/figure.webp",
-   "bytes": 18682,
+   "bytes": 18692,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4584,7 +4584,7 @@
  "ex_db_skull_crusher": [
   {
    "file": "ex/ex_db_skull_crusher/figure.webp",
-   "bytes": 16524,
+   "bytes": 16624,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4633,7 +4633,7 @@
  "ex_jm_press": [
   {
    "file": "ex/ex_jm_press/figure.webp",
-   "bytes": 9646,
+   "bytes": 9716,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4720,7 +4720,7 @@
  "ex_reverse_grip_pushdown": [
   {
    "file": "ex/ex_reverse_grip_pushdown/figure.webp",
-   "bytes": 15560,
+   "bytes": 15634,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4795,7 +4795,7 @@
  "ex_dip_machine": [
   {
    "file": "ex/ex_dip_machine/figure.webp",
-   "bytes": 12146,
+   "bytes": 12332,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4896,7 +4896,7 @@
  "ex_dead_hang": [
   {
    "file": "ex/ex_dead_hang/figure.webp",
-   "bytes": 10432,
+   "bytes": 10526,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4921,7 +4921,7 @@
  "ex_band_assisted_pull_up": [
   {
    "file": "ex/ex_band_assisted_pull_up/figure.webp",
-   "bytes": 8084,
+   "bytes": 8158,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -4958,7 +4958,7 @@
  "ex_scapular_pull_up": [
   {
    "file": "ex/ex_scapular_pull_up/figure.webp",
-   "bytes": 10464,
+   "bytes": 10516,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5007,7 +5007,7 @@
  "ex_inverted_row": [
   {
    "file": "ex/ex_inverted_row/figure.webp",
-   "bytes": 11538,
+   "bytes": 11596,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5032,7 +5032,7 @@
  "ex_neutral_grip_pull_up": [
   {
    "file": "ex/ex_neutral_grip_pull_up/figure.webp",
-   "bytes": 7390,
+   "bytes": 7424,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5081,7 +5081,7 @@
  "ex_pendlay_row": [
   {
    "file": "ex/ex_pendlay_row/figure.webp",
-   "bytes": 8450,
+   "bytes": 8528,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5106,7 +5106,7 @@
  "ex_single_arm_cable_row": [
   {
    "file": "ex/ex_single_arm_cable_row/figure.webp",
-   "bytes": 18390,
+   "bytes": 18442,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5155,7 +5155,7 @@
  "ex_single_arm_lat_pulldown": [
   {
    "file": "ex/ex_single_arm_lat_pulldown/figure.webp",
-   "bytes": 13956,
+   "bytes": 14272,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5242,7 +5242,7 @@
  "ex_bent_over_db_row": [
   {
    "file": "ex/ex_bent_over_db_row/figure.webp",
-   "bytes": 14132,
+   "bytes": 14248,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5329,7 +5329,7 @@
  "ex_smith_row": [
   {
    "file": "ex/ex_smith_row/figure.webp",
-   "bytes": 14902,
+   "bytes": 15048,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5378,7 +5378,7 @@
  "ex_band_row": [
   {
    "file": "ex/ex_band_row/figure.webp",
-   "bytes": 16202,
+   "bytes": 16350,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5493,7 +5493,7 @@
  "ex_reverse_barbell_curl": [
   {
    "file": "ex/ex_reverse_barbell_curl/figure.webp",
-   "bytes": 9134,
+   "bytes": 9188,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5542,7 +5542,7 @@
  "ex_ez_bar_curl": [
   {
    "file": "ex/ex_ez_bar_curl/figure.webp",
-   "bytes": 11510,
+   "bytes": 11740,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5591,7 +5591,7 @@
  "ex_incline_db_curl": [
   {
    "file": "ex/ex_incline_db_curl/figure.webp",
-   "bytes": 17002,
+   "bytes": 16898,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5678,7 +5678,7 @@
  "ex_zottman_curl": [
   {
    "file": "ex/ex_zottman_curl/figure.webp",
-   "bytes": 12020,
+   "bytes": 12156,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5829,7 +5829,7 @@
  "ex_band_curl": [
   {
    "file": "ex/ex_band_curl/figure.webp",
-   "bytes": 12620,
+   "bytes": 12694,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5894,7 +5894,7 @@
  "ex_wrist_roller": [
   {
    "file": "ex/ex_wrist_roller/figure.webp",
-   "bytes": 11224,
+   "bytes": 11328,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -5943,7 +5943,7 @@
  "ex_plate_pinch": [
   {
    "file": "ex/ex_plate_pinch/figure.webp",
-   "bytes": 14828,
+   "bytes": 14948,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6006,7 +6006,7 @@
  "ex_barbell_wrist_curl": [
   {
    "file": "ex/ex_barbell_wrist_curl/figure.webp",
-   "bytes": 7510,
+   "bytes": 7628,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6119,7 +6119,7 @@
  "ex_wall_sit": [
   {
    "file": "ex/ex_wall_sit/figure.webp",
-   "bytes": 9270,
+   "bytes": 9404,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6144,7 +6144,7 @@
  "ex_sumo_squat_db": [
   {
    "file": "ex/ex_sumo_squat_db/figure.webp",
-   "bytes": 13646,
+   "bytes": 13982,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6207,7 +6207,7 @@
  "ex_reverse_lunge_db": [
   {
    "file": "ex/ex_reverse_lunge_db/figure.webp",
-   "bytes": 12882,
+   "bytes": 13166,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6348,7 +6348,7 @@
  "ex_pistol_squat": [
   {
    "file": "ex/ex_pistol_squat/figure.webp",
-   "bytes": 10144,
+   "bytes": 10458,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6397,7 +6397,7 @@
  "ex_sissy_squat": [
   {
    "file": "ex/ex_sissy_squat/figure.webp",
-   "bytes": 11820,
+   "bytes": 12088,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6422,7 +6422,7 @@
  "ex_reverse_hack_squat": [
   {
    "file": "ex/ex_reverse_hack_squat/figure.webp",
-   "bytes": 13836,
+   "bytes": 13984,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6447,7 +6447,7 @@
  "ex_single_leg_press": [
   {
    "file": "ex/ex_single_leg_press/figure.webp",
-   "bytes": 15050,
+   "bytes": 15260,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6472,7 +6472,7 @@
  "ex_jump_squat": [
   {
    "file": "ex/ex_jump_squat/figure.webp",
-   "bytes": 10956,
+   "bytes": 11154,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6559,7 +6559,7 @@
  "ex_box_jump": [
   {
    "file": "ex/ex_box_jump/figure.webp",
-   "bytes": 9312,
+   "bytes": 9476,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6608,7 +6608,7 @@
  "ex_trap_bar_deadlift": [
   {
    "file": "ex/ex_trap_bar_deadlift/figure.webp",
-   "bytes": 11186,
+   "bytes": 11354,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6695,7 +6695,7 @@
  "ex_single_leg_rdl": [
   {
    "file": "ex/ex_single_leg_rdl/figure.webp",
-   "bytes": 12698,
+   "bytes": 12754,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6720,7 +6720,7 @@
  "ex_kb_swing": [
   {
    "file": "ex/ex_kb_swing/figure.webp",
-   "bytes": 10486,
+   "bytes": 10648,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6745,7 +6745,7 @@
  "ex_cable_pull_through": [
   {
    "file": "ex/ex_cable_pull_through/figure.webp",
-   "bytes": 9608,
+   "bytes": 9628,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6794,7 +6794,7 @@
  "ex_nordic_curl": [
   {
    "file": "ex/ex_nordic_curl/figure.webp",
-   "bytes": 9556,
+   "bytes": 9624,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6843,7 +6843,7 @@
  "ex_glute_bridge": [
   {
    "file": "ex/ex_glute_bridge/figure.webp",
-   "bytes": 11468,
+   "bytes": 11522,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6892,7 +6892,7 @@
  "ex_single_leg_glute_bridge": [
   {
    "file": "ex/ex_single_leg_glute_bridge/figure.webp",
-   "bytes": 11764,
+   "bytes": 11848,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6941,7 +6941,7 @@
  "ex_hip_thrust_machine": [
   {
    "file": "ex/ex_hip_thrust_machine/figure.webp",
-   "bytes": 11554,
+   "bytes": 11620,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -6966,7 +6966,7 @@
  "ex_glute_kickback_machine": [
   {
    "file": "ex/ex_glute_kickback_machine/figure.webp",
-   "bytes": 14268,
+   "bytes": 14370,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7005,7 +7005,7 @@
  "ex_cable_hip_abduction": [
   {
    "file": "ex/ex_cable_hip_abduction/figure.webp",
-   "bytes": 18624,
+   "bytes": 18698,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7030,7 +7030,7 @@
  "ex_hip_adduction": [
   {
    "file": "ex/ex_hip_adduction/figure.webp",
-   "bytes": 10834,
+   "bytes": 11050,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7145,7 +7145,7 @@
  "ex_single_leg_calf_raise": [
   {
    "file": "ex/ex_single_leg_calf_raise/figure.webp",
-   "bytes": 10878,
+   "bytes": 10920,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7170,7 +7170,7 @@
  "ex_cable_side_bend": [
   {
    "file": "ex/ex_cable_side_bend/figure.webp",
-   "bytes": 17644,
+   "bytes": 17842,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7195,7 +7195,7 @@
  "ex_db_side_bend": [
   {
    "file": "ex/ex_db_side_bend/figure.webp",
-   "bytes": 12626,
+   "bytes": 12842,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7244,7 +7244,7 @@
  "ex_cable_woodchopper": [
   {
    "file": "ex/ex_cable_woodchopper/figure.webp",
-   "bytes": 15644,
+   "bytes": 15830,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7307,7 +7307,7 @@
  "ex_hollow_hold": [
   {
    "file": "ex/ex_hollow_hold/figure.webp",
-   "bytes": 8348,
+   "bytes": 8372,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7332,7 +7332,7 @@
  "ex_dead_bug": [
   {
    "file": "ex/ex_dead_bug/figure.webp",
-   "bytes": 8756,
+   "bytes": 8844,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7381,7 +7381,7 @@
  "ex_bird_dog": [
   {
    "file": "ex/ex_bird_dog/figure.webp",
-   "bytes": 8894,
+   "bytes": 9010,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7406,7 +7406,7 @@
  "ex_superman": [
   {
    "file": "ex/ex_superman/figure.webp",
-   "bytes": 9300,
+   "bytes": 9462,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7455,7 +7455,7 @@
  "ex_v_up": [
   {
    "file": "ex/ex_v_up/figure.webp",
-   "bytes": 7230,
+   "bytes": 7394,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7542,7 +7542,7 @@
  "ex_bicycle_crunch": [
   {
    "file": "ex/ex_bicycle_crunch/figure.webp",
-   "bytes": 7798,
+   "bytes": 7888,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7629,7 +7629,7 @@
  "ex_reverse_crunch": [
   {
    "file": "ex/ex_reverse_crunch/figure.webp",
-   "bytes": 9538,
+   "bytes": 9610,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7706,7 +7706,7 @@
  "ex_mountain_climber": [
   {
    "file": "ex/ex_mountain_climber/figure.webp",
-   "bytes": 10184,
+   "bytes": 10316,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7759,7 +7759,7 @@
  "ex_turkish_get_up": [
   {
    "file": "ex/ex_turkish_get_up/figure.webp",
-   "bytes": 10384,
+   "bytes": 10838,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7808,7 +7808,7 @@
  "ex_suitcase_carry": [
   {
    "file": "ex/ex_suitcase_carry/figure.webp",
-   "bytes": 12588,
+   "bytes": 12716,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7847,7 +7847,7 @@
  "ex_burpee": [
   {
    "file": "ex/ex_burpee/figure.webp",
-   "bytes": 8752,
+   "bytes": 8978,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7872,7 +7872,7 @@
  "ex_jump_rope": [
   {
    "file": "ex/ex_jump_rope/figure.webp",
-   "bytes": 12724,
+   "bytes": 12894,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7921,7 +7921,7 @@
  "ex_battle_ropes": [
   {
    "file": "ex/ex_battle_ropes/figure.webp",
-   "bytes": 11028,
+   "bytes": 11134,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -7960,7 +7960,7 @@
  "ex_bear_crawl": [
   {
    "file": "ex/ex_bear_crawl/figure.webp",
-   "bytes": 10904,
+   "bytes": 11034,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -8239,7 +8239,7 @@
  "ex_cat_cow": [
   {
    "file": "ex/ex_cat_cow/figure.webp",
-   "bytes": 10226,
+   "bytes": 10324,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -8316,7 +8316,7 @@
  "ex_worlds_greatest_stretch": [
   {
    "file": "ex/ex_worlds_greatest_stretch/figure.webp",
-   "bytes": 10628,
+   "bytes": 10756,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -8445,7 +8445,7 @@
  "ex_lat_pulldown_neutral": [
   {
    "file": "ex/ex_lat_pulldown_neutral/figure.webp",
-   "bytes": 12490,
+   "bytes": 12566,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -8482,7 +8482,7 @@
  "ex_cable_kickback": [
   {
    "file": "ex/ex_cable_kickback/figure.webp",
-   "bytes": 17006,
+   "bytes": 16994,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -8519,7 +8519,7 @@
  "ex_bayesian_curl": [
   {
    "file": "ex/ex_bayesian_curl/figure.webp",
-   "bytes": 9526,
+   "bytes": 9624,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -8764,7 +8764,7 @@
  "ex_db_floor_press": [
   {
    "file": "ex/ex_db_floor_press/figure.webp",
-   "bytes": 12060,
+   "bytes": 12258,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -8801,7 +8801,7 @@
  "ex_db_deadlift": [
   {
    "file": "ex/ex_db_deadlift/figure.webp",
-   "bytes": 12666,
+   "bytes": 12822,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -8890,7 +8890,7 @@
  "ex_bw_single_leg_calf_raise": [
   {
    "file": "ex/ex_bw_single_leg_calf_raise/figure.webp",
-   "bytes": 10810,
+   "bytes": 10842,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -8953,7 +8953,7 @@
  "ex_db_leg_curl": [
   {
    "file": "ex/ex_db_leg_curl/figure.webp",
-   "bytes": 12474,
+   "bytes": 12670,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9016,7 +9016,7 @@
  "ex_bw_reverse_lunge": [
   {
    "file": "ex/ex_bw_reverse_lunge/figure.webp",
-   "bytes": 11514,
+   "bytes": 11752,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9053,7 +9053,7 @@
  "ex_bw_bulgarian_split_squat": [
   {
    "file": "ex/ex_bw_bulgarian_split_squat/figure.webp",
-   "bytes": 13318,
+   "bytes": 13662,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9116,7 +9116,7 @@
  "ex_cossack_squat": [
   {
    "file": "ex/ex_cossack_squat/figure.webp",
-   "bytes": 12666,
+   "bytes": 12876,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9153,7 +9153,7 @@
  "ex_bw_single_leg_hip_thrust": [
   {
    "file": "ex/ex_bw_single_leg_hip_thrust/figure.webp",
-   "bytes": 9784,
+   "bytes": 9884,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9306,7 +9306,7 @@
  "ex_archer_push_up": [
   {
    "file": "ex/ex_archer_push_up/figure.webp",
-   "bytes": 8346,
+   "bytes": 8542,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9447,7 +9447,7 @@
  "ex_trx_row": [
   {
    "file": "ex/ex_trx_row/figure.webp",
-   "bytes": 9582,
+   "bytes": 9642,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9484,7 +9484,7 @@
  "ex_trx_biceps_curl": [
   {
    "file": "ex/ex_trx_biceps_curl/figure.webp",
-   "bytes": 8258,
+   "bytes": 8288,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9521,7 +9521,7 @@
  "ex_trx_face_pull": [
   {
    "file": "ex/ex_trx_face_pull/figure.webp",
-   "bytes": 9834,
+   "bytes": 9832,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9558,7 +9558,7 @@
  "ex_trx_y_fly": [
   {
    "file": "ex/ex_trx_y_fly/figure.webp",
-   "bytes": 9822,
+   "bytes": 9886,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9595,7 +9595,7 @@
  "ex_trx_t_fly": [
   {
    "file": "ex/ex_trx_t_fly/figure.webp",
-   "bytes": 11078,
+   "bytes": 11126,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9632,7 +9632,7 @@
  "ex_trx_chest_press": [
   {
    "file": "ex/ex_trx_chest_press/figure.webp",
-   "bytes": 9828,
+   "bytes": 9996,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9669,7 +9669,7 @@
  "ex_trx_triceps_extension": [
   {
    "file": "ex/ex_trx_triceps_extension/figure.webp",
-   "bytes": 7996,
+   "bytes": 8062,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9732,7 +9732,7 @@
  "ex_trx_squat": [
   {
    "file": "ex/ex_trx_squat/figure.webp",
-   "bytes": 7734,
+   "bytes": 7804,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9821,7 +9821,7 @@
  "ex_trx_knee_tuck": [
   {
    "file": "ex/ex_trx_knee_tuck/figure.webp",
-   "bytes": 10352,
+   "bytes": 10388,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9858,7 +9858,7 @@
  "ex_trx_pike": [
   {
    "file": "ex/ex_trx_pike/figure.webp",
-   "bytes": 11078,
+   "bytes": 11120,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9921,7 +9921,7 @@
  "ex_trx_hamstring_curl": [
   {
    "file": "ex/ex_trx_hamstring_curl/figure.webp",
-   "bytes": 10934,
+   "bytes": 10788,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -9958,7 +9958,7 @@
  "ex_trx_lunge": [
   {
    "file": "ex/ex_trx_lunge/figure.webp",
-   "bytes": 7294,
+   "bytes": 7372,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10463,7 +10463,7 @@
  "ex_smith_decline_press": [
   {
    "file": "ex/ex_smith_decline_press/figure.webp",
-   "bytes": 23256,
+   "bytes": 23354,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10476,7 +10476,7 @@
  "ex_decline_press_machine": [
   {
    "file": "ex/ex_decline_press_machine/figure.webp",
-   "bytes": 16264,
+   "bytes": 16514,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10489,7 +10489,7 @@
  "ex_high_cable_fly": [
   {
    "file": "ex/ex_high_cable_fly/figure.webp",
-   "bytes": 15190,
+   "bytes": 15268,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10502,7 +10502,7 @@
  "ex_cable_chest_press": [
   {
    "file": "ex/ex_cable_chest_press/figure.webp",
-   "bytes": 8980,
+   "bytes": 9158,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10515,7 +10515,7 @@
  "ex_single_arm_cable_fly": [
   {
    "file": "ex/ex_single_arm_cable_fly/figure.webp",
-   "bytes": 17734,
+   "bytes": 18004,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10528,7 +10528,7 @@
  "ex_decline_db_fly": [
   {
    "file": "ex/ex_decline_db_fly/figure.webp",
-   "bytes": 14680,
+   "bytes": 14942,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10541,7 +10541,7 @@
  "ex_wide_grip_bench": [
   {
    "file": "ex/ex_wide_grip_bench/figure.webp",
-   "bytes": 10362,
+   "bytes": 10506,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10554,7 +10554,7 @@
  "ex_reverse_grip_bench": [
   {
    "file": "ex/ex_reverse_grip_bench/figure.webp",
-   "bytes": 10098,
+   "bytes": 10320,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10567,7 +10567,7 @@
  "ex_kb_floor_press": [
   {
    "file": "ex/ex_kb_floor_press/figure.webp",
-   "bytes": 11332,
+   "bytes": 11458,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10580,7 +10580,7 @@
  "ex_trx_chest_fly": [
   {
    "file": "ex/ex_trx_chest_fly/figure.webp",
-   "bytes": 10628,
+   "bytes": 10778,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10593,7 +10593,7 @@
  "ex_hang_clean": [
   {
    "file": "ex/ex_hang_clean/figure.webp",
-   "bytes": 8922,
+   "bytes": 8840,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10606,7 +10606,7 @@
  "ex_hang_power_clean": [
   {
    "file": "ex/ex_hang_power_clean/figure.webp",
-   "bytes": 9658,
+   "bytes": 9838,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10619,7 +10619,7 @@
  "ex_clean_and_jerk": [
   {
    "file": "ex/ex_clean_and_jerk/figure.webp",
-   "bytes": 10454,
+   "bytes": 10724,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10632,7 +10632,7 @@
  "ex_clean_and_press": [
   {
    "file": "ex/ex_clean_and_press/figure.webp",
-   "bytes": 10524,
+   "bytes": 10664,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10645,7 +10645,7 @@
  "ex_push_jerk": [
   {
    "file": "ex/ex_push_jerk/figure.webp",
-   "bytes": 10358,
+   "bytes": 10770,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10658,7 +10658,7 @@
  "ex_split_jerk": [
   {
    "file": "ex/ex_split_jerk/figure.webp",
-   "bytes": 10284,
+   "bytes": 10438,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10671,7 +10671,7 @@
  "ex_snatch": [
   {
    "file": "ex/ex_snatch/figure.webp",
-   "bytes": 11374,
+   "bytes": 11506,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10684,7 +10684,7 @@
  "ex_power_snatch": [
   {
    "file": "ex/ex_power_snatch/figure.webp",
-   "bytes": 11402,
+   "bytes": 11532,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10697,7 +10697,7 @@
  "ex_hang_snatch": [
   {
    "file": "ex/ex_hang_snatch/figure.webp",
-   "bytes": 10504,
+   "bytes": 10626,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10710,7 +10710,7 @@
  "ex_snatch_pull": [
   {
    "file": "ex/ex_snatch_pull/figure.webp",
-   "bytes": 11212,
+   "bytes": 11284,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10723,7 +10723,7 @@
  "ex_thruster": [
   {
    "file": "ex/ex_thruster/figure.webp",
-   "bytes": 9386,
+   "bytes": 9534,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10736,7 +10736,7 @@
  "ex_db_thruster": [
   {
    "file": "ex/ex_db_thruster/figure.webp",
-   "bytes": 11072,
+   "bytes": 11232,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10749,7 +10749,7 @@
  "ex_db_snatch": [
   {
    "file": "ex/ex_db_snatch/figure.webp",
-   "bytes": 10528,
+   "bytes": 10658,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10762,7 +10762,7 @@
  "ex_kb_windmill": [
   {
    "file": "ex/ex_kb_windmill/figure.webp",
-   "bytes": 11550,
+   "bytes": 11712,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10775,7 +10775,7 @@
  "ex_smith_close_grip_bench": [
   {
    "file": "ex/ex_smith_close_grip_bench/figure.webp",
-   "bytes": 12290,
+   "bytes": 12380,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10788,7 +10788,7 @@
  "ex_tate_press": [
   {
    "file": "ex/ex_tate_press/figure.webp",
-   "bytes": 17410,
+   "bytes": 17866,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10801,7 +10801,7 @@
  "ex_single_arm_overhead_cable": [
   {
    "file": "ex/ex_single_arm_overhead_cable/figure.webp",
-   "bytes": 9890,
+   "bytes": 9986,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10814,7 +10814,7 @@
  "ex_cross_cable_triceps": [
   {
    "file": "ex/ex_cross_cable_triceps/figure.webp",
-   "bytes": 17742,
+   "bytes": 17808,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10827,7 +10827,7 @@
  "ex_machine_triceps_extension": [
   {
    "file": "ex/ex_machine_triceps_extension/figure.webp",
-   "bytes": 21546,
+   "bytes": 21650,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10840,7 +10840,7 @@
  "ex_z_press": [
   {
    "file": "ex/ex_z_press/figure.webp",
-   "bytes": 9148,
+   "bytes": 9238,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10853,7 +10853,7 @@
  "ex_bradford_press": [
   {
    "file": "ex/ex_bradford_press/figure.webp",
-   "bytes": 10354,
+   "bytes": 10478,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10866,7 +10866,7 @@
  "ex_band_overhead_press": [
   {
    "file": "ex/ex_band_overhead_press/figure.webp",
-   "bytes": 12666,
+   "bytes": 12792,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10879,7 +10879,7 @@
  "ex_band_lateral_raise": [
   {
    "file": "ex/ex_band_lateral_raise/figure.webp",
-   "bytes": 17652,
+   "bytes": 17706,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10892,7 +10892,7 @@
  "ex_band_external_rotation": [
   {
    "file": "ex/ex_band_external_rotation/figure.webp",
-   "bytes": 12544,
+   "bytes": 12546,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10905,7 +10905,7 @@
  "ex_kb_halo": [
   {
    "file": "ex/ex_kb_halo/figure.webp",
-   "bytes": 12004,
+   "bytes": 12042,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10918,7 +10918,7 @@
  "ex_trap_bar_shrug": [
   {
    "file": "ex/ex_trap_bar_shrug/figure.webp",
-   "bytes": 10958,
+   "bytes": 11012,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10931,7 +10931,7 @@
  "ex_sit_up": [
   {
    "file": "ex/ex_sit_up/figure.webp",
-   "bytes": 10180,
+   "bytes": 10202,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10944,7 +10944,7 @@
  "ex_hanging_knee_raise": [
   {
    "file": "ex/ex_hanging_knee_raise/figure.webp",
-   "bytes": 8718,
+   "bytes": 8790,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10957,7 +10957,7 @@
  "ex_toes_to_bar": [
   {
    "file": "ex/ex_toes_to_bar/figure.webp",
-   "bytes": 7380,
+   "bytes": 7492,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10970,7 +10970,7 @@
  "ex_ball_leg_curl": [
   {
    "file": "ex/ex_ball_leg_curl/figure.webp",
-   "bytes": 11880,
+   "bytes": 12118,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10983,7 +10983,7 @@
  "ex_body_saw": [
   {
    "file": "ex/ex_body_saw/figure.webp",
-   "bytes": 7564,
+   "bytes": 7618,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -10996,7 +10996,7 @@
  "ex_trx_side_plank": [
   {
    "file": "ex/ex_trx_side_plank/figure.webp",
-   "bytes": 9174,
+   "bytes": 9292,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11009,7 +11009,7 @@
  "ex_trx_body_saw": [
   {
    "file": "ex/ex_trx_body_saw/figure.webp",
-   "bytes": 9014,
+   "bytes": 9110,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11022,7 +11022,7 @@
  "ex_trx_mountain_climber": [
   {
    "file": "ex/ex_trx_mountain_climber/figure.webp",
-   "bytes": 12058,
+   "bytes": 12088,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11035,7 +11035,7 @@
  "ex_trx_hip_thrust": [
   {
    "file": "ex/ex_trx_hip_thrust/figure.webp",
-   "bytes": 10074,
+   "bytes": 10210,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11048,7 +11048,7 @@
  "ex_trx_single_arm_row": [
   {
    "file": "ex/ex_trx_single_arm_row/figure.webp",
-   "bytes": 8758,
+   "bytes": 8850,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11061,7 +11061,7 @@
  "ex_barbell_glute_bridge": [
   {
    "file": "ex/ex_barbell_glute_bridge/figure.webp",
-   "bytes": 11710,
+   "bytes": 11834,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11074,7 +11074,7 @@
  "ex_b_stance_hip_thrust": [
   {
    "file": "ex/ex_b_stance_hip_thrust/figure.webp",
-   "bytes": 11992,
+   "bytes": 12140,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11087,7 +11087,7 @@
  "ex_frog_pump": [
   {
    "file": "ex/ex_frog_pump/figure.webp",
-   "bytes": 10228,
+   "bytes": 10320,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11100,7 +11100,7 @@
  "ex_band_standing_abduction": [
   {
    "file": "ex/ex_band_standing_abduction/figure.webp",
-   "bytes": 15702,
+   "bytes": 15726,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11113,7 +11113,7 @@
  "ex_fire_hydrant": [
   {
    "file": "ex/ex_fire_hydrant/figure.webp",
-   "bytes": 12420,
+   "bytes": 12432,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11126,7 +11126,7 @@
  "ex_copenhagen_plank": [
   {
    "file": "ex/ex_copenhagen_plank/figure.webp",
-   "bytes": 11586,
+   "bytes": 11724,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11139,7 +11139,7 @@
  "ex_smith_calf_raise": [
   {
    "file": "ex/ex_smith_calf_raise/figure.webp",
-   "bytes": 15092,
+   "bytes": 15118,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11152,7 +11152,7 @@
  "ex_tibialis_raise": [
   {
    "file": "ex/ex_tibialis_raise/figure.webp",
-   "bytes": 9734,
+   "bytes": 9874,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11165,7 +11165,7 @@
  "ex_pogo_hops": [
   {
    "file": "ex/ex_pogo_hops/figure.webp",
-   "bytes": 10230,
+   "bytes": 10222,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11178,7 +11178,7 @@
  "ex_broad_jump": [
   {
    "file": "ex/ex_broad_jump/figure.webp",
-   "bytes": 11602,
+   "bytes": 11816,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11191,7 +11191,7 @@
  "ex_tuck_jump": [
   {
    "file": "ex/ex_tuck_jump/figure.webp",
-   "bytes": 7578,
+   "bytes": 7722,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11204,7 +11204,7 @@
  "ex_wall_ball": [
   {
    "file": "ex/ex_wall_ball/figure.webp",
-   "bytes": 6740,
+   "bytes": 6878,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11217,7 +11217,7 @@
  "ex_assisted_pull_up_machine": [
   {
    "file": "ex/ex_assisted_pull_up_machine/figure.webp",
-   "bytes": 8394,
+   "bytes": 8424,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11230,7 +11230,7 @@
  "ex_wide_grip_pull_up": [
   {
    "file": "ex/ex_wide_grip_pull_up/figure.webp",
-   "bytes": 8208,
+   "bytes": 8258,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11243,7 +11243,7 @@
  "ex_l_sit_pull_up": [
   {
    "file": "ex/ex_l_sit_pull_up/figure.webp",
-   "bytes": 5130,
+   "bytes": 5216,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11256,7 +11256,7 @@
  "ex_muscle_up": [
   {
    "file": "ex/ex_muscle_up/figure.webp",
-   "bytes": 6500,
+   "bytes": 6684,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11269,7 +11269,7 @@
  "ex_wide_grip_cable_row": [
   {
    "file": "ex/ex_wide_grip_cable_row/figure.webp",
-   "bytes": 18052,
+   "bytes": 18086,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11282,7 +11282,7 @@
  "ex_chest_supported_t_bar": [
   {
    "file": "ex/ex_chest_supported_t_bar/figure.webp",
-   "bytes": 13262,
+   "bytes": 13480,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11295,7 +11295,7 @@
  "ex_meadows_row": [
   {
    "file": "ex/ex_meadows_row/figure.webp",
-   "bytes": 10794,
+   "bytes": 10904,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11308,7 +11308,7 @@
  "ex_seal_row": [
   {
    "file": "ex/ex_seal_row/figure.webp",
-   "bytes": 9768,
+   "bytes": 9896,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11321,7 +11321,7 @@
  "ex_gorilla_row": [
   {
    "file": "ex/ex_gorilla_row/figure.webp",
-   "bytes": 18266,
+   "bytes": 18212,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11334,7 +11334,7 @@
  "ex_sumo_deadlift": [
   {
    "file": "ex/ex_sumo_deadlift/figure.webp",
-   "bytes": 10348,
+   "bytes": 10596,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11347,7 +11347,7 @@
  "ex_deficit_deadlift": [
   {
    "file": "ex/ex_deficit_deadlift/figure.webp",
-   "bytes": 11080,
+   "bytes": 11158,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11360,7 +11360,7 @@
  "ex_snatch_grip_deadlift": [
   {
    "file": "ex/ex_snatch_grip_deadlift/figure.webp",
-   "bytes": 11006,
+   "bytes": 11136,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11373,7 +11373,7 @@
  "ex_reverse_hyper": [
   {
    "file": "ex/ex_reverse_hyper/figure.webp",
-   "bytes": 13916,
+   "bytes": 14064,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11386,7 +11386,7 @@
  "ex_back_extension_machine": [
   {
    "file": "ex/ex_back_extension_machine/figure.webp",
-   "bytes": 10104,
+   "bytes": 10110,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11399,7 +11399,7 @@
  "ex_band_good_morning": [
   {
    "file": "ex/ex_band_good_morning/figure.webp",
-   "bytes": 14210,
+   "bytes": 13936,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11412,7 +11412,7 @@
  "ex_trap_bar_farmers_walk": [
   {
    "file": "ex/ex_trap_bar_farmers_walk/figure.webp",
-   "bytes": 10866,
+   "bytes": 11090,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11425,7 +11425,7 @@
  "ex_concentration_curl": [
   {
    "file": "ex/ex_concentration_curl/figure.webp",
-   "bytes": 17724,
+   "bytes": 17678,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11438,7 +11438,7 @@
  "ex_cross_body_hammer": [
   {
    "file": "ex/ex_cross_body_hammer/figure.webp",
-   "bytes": 12234,
+   "bytes": 12346,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11451,7 +11451,7 @@
  "ex_drag_curl": [
   {
    "file": "ex/ex_drag_curl/figure.webp",
-   "bytes": 9332,
+   "bytes": 9426,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11464,7 +11464,7 @@
  "ex_kb_curl": [
   {
    "file": "ex/ex_kb_curl/figure.webp",
-   "bytes": 11426,
+   "bytes": 11566,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11477,7 +11477,7 @@
  "ex_cable_wrist_curl": [
   {
    "file": "ex/ex_cable_wrist_curl/figure.webp",
-   "bytes": 15256,
+   "bytes": 15392,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11490,7 +11490,7 @@
  "ex_towel_hang": [
   {
    "file": "ex/ex_towel_hang/figure.webp",
-   "bytes": 9312,
+   "bytes": 9414,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11503,7 +11503,7 @@
  "ex_smith_squat": [
   {
    "file": "ex/ex_smith_squat/figure.webp",
-   "bytes": 13732,
+   "bytes": 13848,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11516,7 +11516,7 @@
  "ex_smith_front_squat": [
   {
    "file": "ex/ex_smith_front_squat/figure.webp",
-   "bytes": 12954,
+   "bytes": 13106,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11529,7 +11529,7 @@
  "ex_smith_bulgarian": [
   {
    "file": "ex/ex_smith_bulgarian/figure.webp",
-   "bytes": 13254,
+   "bytes": 13496,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11542,7 +11542,7 @@
  "ex_pause_squat": [
   {
    "file": "ex/ex_pause_squat/figure.webp",
-   "bytes": 8676,
+   "bytes": 8786,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11555,7 +11555,7 @@
  "ex_zercher_squat": [
   {
    "file": "ex/ex_zercher_squat/figure.webp",
-   "bytes": 8692,
+   "bytes": 8894,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11568,7 +11568,7 @@
  "ex_belt_squat": [
   {
    "file": "ex/ex_belt_squat/figure.webp",
-   "bytes": 13302,
+   "bytes": 13592,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11581,7 +11581,7 @@
  "ex_seated_leg_press": [
   {
    "file": "ex/ex_seated_leg_press/figure.webp",
-   "bytes": 15072,
+   "bytes": 15244,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11594,7 +11594,7 @@
  "ex_barbell_bulgarian": [
   {
    "file": "ex/ex_barbell_bulgarian/figure.webp",
-   "bytes": 9038,
+   "bytes": 9224,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11607,7 +11607,7 @@
  "ex_barbell_split_squat": [
   {
    "file": "ex/ex_barbell_split_squat/figure.webp",
-   "bytes": 9052,
+   "bytes": 9172,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11620,7 +11620,7 @@
  "ex_barbell_reverse_lunge": [
   {
    "file": "ex/ex_barbell_reverse_lunge/figure.webp",
-   "bytes": 8972,
+   "bytes": 9110,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11633,7 +11633,7 @@
  "ex_db_walking_lunge": [
   {
    "file": "ex/ex_db_walking_lunge/figure.webp",
-   "bytes": 12900,
+   "bytes": 13156,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11646,7 +11646,7 @@
  "ex_front_foot_elevated_split_squat": [
   {
    "file": "ex/ex_front_foot_elevated_split_squat/figure.webp",
-   "bytes": 12778,
+   "bytes": 13000,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11659,7 +11659,7 @@
  "ex_band_squat": [
   {
    "file": "ex/ex_band_squat/figure.webp",
-   "bytes": 14382,
+   "bytes": 14532,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11672,7 +11672,7 @@
  "ex_band_leg_curl": [
   {
    "file": "ex/ex_band_leg_curl/figure.webp",
-   "bytes": 7902,
+   "bytes": 7988,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11685,7 +11685,7 @@
  "ex_low_cable_fly": [
   {
    "file": "ex/ex_low_cable_fly/figure.webp",
-   "bytes": 14968,
+   "bytes": 15074,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11698,7 +11698,7 @@
  "ex_incline_hammer_curl": [
   {
    "file": "ex/ex_incline_hammer_curl/figure.webp",
-   "bytes": 15624,
+   "bytes": 15746,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11711,7 +11711,7 @@
  "ex_torso_rotation_machine": [
   {
    "file": "ex/ex_torso_rotation_machine/figure.webp",
-   "bytes": 9410,
+   "bytes": 9702,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11724,7 +11724,7 @@
  "ex_single_leg_extension": [
   {
    "file": "ex/ex_single_leg_extension/figure.webp",
-   "bytes": 17144,
+   "bytes": 16938,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11737,7 +11737,7 @@
  "ex_single_arm_db_bench": [
   {
    "file": "ex/ex_single_arm_db_bench/figure.webp",
-   "bytes": 16484,
+   "bytes": 17038,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11750,7 +11750,7 @@
  "ex_two_arm_landmine_press": [
   {
    "file": "ex/ex_two_arm_landmine_press/figure.webp",
-   "bytes": 11986,
+   "bytes": 12128,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11763,7 +11763,7 @@
  "ex_seated_barbell_press": [
   {
    "file": "ex/ex_seated_barbell_press/figure.webp",
-   "bytes": 13472,
+   "bytes": 13586,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11776,7 +11776,7 @@
  "ex_machine_pullover": [
   {
    "file": "ex/ex_machine_pullover/figure.webp",
-   "bytes": 10058,
+   "bytes": 10110,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11789,7 +11789,7 @@
  "ex_pendulum_squat": [
   {
    "file": "ex/ex_pendulum_squat/figure.webp",
-   "bytes": 18802,
+   "bytes": 18810,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11802,7 +11802,7 @@
  "ex_trx_plank": [
   {
    "file": "ex/ex_trx_plank/figure.webp",
-   "bytes": 8948,
+   "bytes": 8992,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11815,7 +11815,7 @@
  "ex_reverse_cable_curl": [
   {
    "file": "ex/ex_reverse_cable_curl/figure.webp",
-   "bytes": 15434,
+   "bytes": 15514,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
@@ -11828,7 +11828,7 @@
  "ex_reverse_cable_crossover": [
   {
    "file": "ex/ex_reverse_cable_crossover/figure.webp",
-   "bytes": 15586,
+   "bytes": 15588,
    "w": 640,
    "h": 640,
    "author": "Mustafa Cihat Aykaş",
