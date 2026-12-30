@@ -1,6 +1,17 @@
 {
  "ex_chest_press_machine": [
   {
+   "file": "ex/ex_chest_press_machine/figure.webp",
+   "bytes": 17156,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_chest_press_machine/1.webp",
    "bytes": 32996,
    "w": 720,
@@ -63,6 +74,17 @@
  ],
  "ex_incline_db_press": [
   {
+   "file": "ex/ex_incline_db_press/figure.webp",
+   "bytes": 17802,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_incline_db_press/1.webp",
    "bytes": 12098,
    "w": 298,
@@ -88,6 +110,17 @@
   }
  ],
  "ex_cable_fly": [
+  {
+   "file": "ex/ex_cable_fly/figure.webp",
+   "bytes": 15324,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_cable_fly/1.webp",
    "bytes": 16032,
@@ -139,6 +172,17 @@
  ],
  "ex_shoulder_press_machine": [
   {
+   "file": "ex/ex_shoulder_press_machine/figure.webp",
+   "bytes": 21164,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_shoulder_press_machine/1.webp",
    "bytes": 20252,
    "w": 543,
@@ -164,6 +208,17 @@
   }
  ],
  "ex_biceps_cable_curl": [
+  {
+   "file": "ex/ex_biceps_cable_curl/figure.webp",
+   "bytes": 14984,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_biceps_cable_curl/1.webp",
    "bytes": 15502,
@@ -191,6 +246,17 @@
  ],
  "ex_hack_squat": [
   {
+   "file": "ex/ex_hack_squat/figure.webp",
+   "bytes": 16592,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_hack_squat/1.webp",
    "bytes": 23160,
    "w": 720,
@@ -217,6 +283,17 @@
  ],
  "ex_rdl": [
   {
+   "file": "ex/ex_rdl/figure.webp",
+   "bytes": 8742,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_rdl/1.webp",
    "bytes": 13036,
    "w": 616,
@@ -230,6 +307,17 @@
   }
  ],
  "ex_lying_leg_curl": [
+  {
+   "file": "ex/ex_lying_leg_curl/figure.webp",
+   "bytes": 15484,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_lying_leg_curl/1.webp",
    "bytes": 15704,
@@ -257,6 +345,17 @@
  ],
  "ex_seated_leg_curl": [
   {
+   "file": "ex/ex_seated_leg_curl/figure.webp",
+   "bytes": 21342,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_seated_leg_curl/1.webp",
    "bytes": 22486,
    "w": 484,
@@ -282,6 +381,17 @@
   }
  ],
  "ex_hanging_leg_raise": [
+  {
+   "file": "ex/ex_hanging_leg_raise/figure.webp",
+   "bytes": 7504,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_hanging_leg_raise/1.webp",
    "bytes": 17854,
@@ -335,6 +445,17 @@
  ],
  "ex_back_extension": [
   {
+   "file": "ex/ex_back_extension/figure.webp",
+   "bytes": 13936,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_back_extension/1.webp",
    "bytes": 19150,
    "w": 550,
@@ -360,6 +481,17 @@
   }
  ],
  "ex_db_bench_press": [
+  {
+   "file": "ex/ex_db_bench_press/figure.webp",
+   "bytes": 17306,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_bench_press/1.webp",
    "bytes": 21552,
@@ -387,6 +519,17 @@
  ],
  "ex_hammer_curl": [
   {
+   "file": "ex/ex_hammer_curl/figure.webp",
+   "bytes": 11430,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_hammer_curl/1.webp",
    "bytes": 16186,
    "w": 324,
@@ -412,6 +555,17 @@
   }
  ],
  "ex_pallof_press": [
+  {
+   "file": "ex/ex_pallof_press/figure.webp",
+   "bytes": 15522,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_pallof_press/1.webp",
    "bytes": 17252,
@@ -441,6 +595,17 @@
  ],
  "ex_plank": [
   {
+   "file": "ex/ex_plank/figure.webp",
+   "bytes": 8146,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_plank/1.webp",
    "bytes": 14302,
    "w": 720,
@@ -454,6 +619,17 @@
   }
  ],
  "ex_db_pullover": [
+  {
+   "file": "ex/ex_db_pullover/figure.webp",
+   "bytes": 14724,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_pullover/1.webp",
    "bytes": 22486,
@@ -495,6 +671,17 @@
  ],
  "ex_db_lateral_raise": [
   {
+   "file": "ex/ex_db_lateral_raise/figure.webp",
+   "bytes": 13380,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_db_lateral_raise/1.webp",
    "bytes": 15636,
    "w": 360,
@@ -520,6 +707,17 @@
   }
  ],
  "ex_db_shrug": [
+  {
+   "file": "ex/ex_db_shrug/figure.webp",
+   "bytes": 12342,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_shrug/1.webp",
    "bytes": 17550,
@@ -547,6 +745,17 @@
  ],
  "ex_bench_press_barbell": [
   {
+   "file": "ex/ex_bench_press_barbell/figure.webp",
+   "bytes": 10618,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_bench_press_barbell/1.webp",
    "bytes": 24810,
    "w": 693,
@@ -572,6 +781,17 @@
   }
  ],
  "ex_incline_bench_barbell": [
+  {
+   "file": "ex/ex_incline_bench_barbell/figure.webp",
+   "bytes": 12012,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_incline_bench_barbell/1.webp",
    "bytes": 24348,
@@ -599,6 +819,17 @@
  ],
  "ex_decline_bench_barbell": [
   {
+   "file": "ex/ex_decline_bench_barbell/figure.webp",
+   "bytes": 16186,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_decline_bench_barbell/1.webp",
    "bytes": 23760,
    "w": 720,
@@ -624,6 +855,17 @@
   }
  ],
  "ex_db_fly": [
+  {
+   "file": "ex/ex_db_fly/figure.webp",
+   "bytes": 10974,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_fly/1.webp",
    "bytes": 20476,
@@ -651,6 +893,17 @@
  ],
  "ex_pec_deck": [
   {
+   "file": "ex/ex_pec_deck/figure.webp",
+   "bytes": 9356,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_pec_deck/1.webp",
    "bytes": 23780,
    "w": 494,
@@ -677,6 +930,17 @@
  ],
  "ex_dips": [
   {
+   "file": "ex/ex_dips/figure.webp",
+   "bytes": 10418,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_dips/1.webp",
    "bytes": 30662,
    "w": 646,
@@ -691,6 +955,17 @@
  ],
  "ex_pull_up": [
   {
+   "file": "ex/ex_pull_up/figure.webp",
+   "bytes": 7832,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_pull_up/1.webp",
    "bytes": 12170,
    "w": 431,
@@ -704,6 +979,17 @@
   }
  ],
  "ex_chin_up": [
+  {
+   "file": "ex/ex_chin_up/figure.webp",
+   "bytes": 7300,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_chin_up/1.webp",
    "bytes": 14336,
@@ -731,6 +1017,17 @@
  ],
  "ex_barbell_row": [
   {
+   "file": "ex/ex_barbell_row/figure.webp",
+   "bytes": 10328,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_barbell_row/1.webp",
    "bytes": 24130,
    "w": 692,
@@ -756,6 +1053,17 @@
   }
  ],
  "ex_seated_cable_row": [
+  {
+   "file": "ex/ex_seated_cable_row/figure.webp",
+   "bytes": 17758,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_seated_cable_row/1.webp",
    "bytes": 17324,
@@ -783,6 +1091,17 @@
  ],
  "ex_t_bar_row": [
   {
+   "file": "ex/ex_t_bar_row/figure.webp",
+   "bytes": 11792,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_t_bar_row/1.webp",
    "bytes": 26768,
    "w": 669,
@@ -808,6 +1127,17 @@
   }
  ],
  "ex_front_squat": [
+  {
+   "file": "ex/ex_front_squat/figure.webp",
+   "bytes": 7848,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_front_squat/1.webp",
    "bytes": 19660,
@@ -861,6 +1191,17 @@
  ],
  "ex_good_morning": [
   {
+   "file": "ex/ex_good_morning/figure.webp",
+   "bytes": 8402,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_good_morning/1.webp",
    "bytes": 17942,
    "w": 627,
@@ -886,6 +1227,17 @@
   }
  ],
  "ex_ohp_barbell": [
+  {
+   "file": "ex/ex_ohp_barbell/figure.webp",
+   "bytes": 10616,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_ohp_barbell/1.webp",
    "bytes": 22138,
@@ -913,6 +1265,17 @@
  ],
  "ex_db_shoulder_press": [
   {
+   "file": "ex/ex_db_shoulder_press/figure.webp",
+   "bytes": 13800,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_db_shoulder_press/1.webp",
    "bytes": 20126,
    "w": 521,
@@ -939,6 +1302,17 @@
  ],
  "ex_front_raise_db": [
   {
+   "file": "ex/ex_front_raise_db/figure.webp",
+   "bytes": 11382,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_front_raise_db/1.webp",
    "bytes": 16870,
    "w": 282,
@@ -952,6 +1326,17 @@
   }
  ],
  "ex_db_rear_delt_fly": [
+  {
+   "file": "ex/ex_db_rear_delt_fly/figure.webp",
+   "bytes": 11146,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_rear_delt_fly/1.webp",
    "bytes": 27504,
@@ -979,6 +1364,17 @@
  ],
  "ex_barbell_shrug": [
   {
+   "file": "ex/ex_barbell_shrug/figure.webp",
+   "bytes": 10578,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_barbell_shrug/1.webp",
    "bytes": 18326,
    "w": 492,
@@ -1004,6 +1400,17 @@
   }
  ],
  "ex_barbell_curl": [
+  {
+   "file": "ex/ex_barbell_curl/figure.webp",
+   "bytes": 9046,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_barbell_curl/1.webp",
    "bytes": 19844,
@@ -1031,6 +1438,17 @@
  ],
  "ex_db_curl": [
   {
+   "file": "ex/ex_db_curl/figure.webp",
+   "bytes": 11646,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_db_curl/1.webp",
    "bytes": 15734,
    "w": 326,
@@ -1056,6 +1474,17 @@
   }
  ],
  "ex_preacher_curl": [
+  {
+   "file": "ex/ex_preacher_curl/figure.webp",
+   "bytes": 16902,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_preacher_curl/1.webp",
    "bytes": 17698,
@@ -1083,6 +1512,17 @@
  ],
  "ex_skull_crusher": [
   {
+   "file": "ex/ex_skull_crusher/figure.webp",
+   "bytes": 13288,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_skull_crusher/1.webp",
    "bytes": 19090,
    "w": 720,
@@ -1108,6 +1548,17 @@
   }
  ],
  "ex_close_grip_bench": [
+  {
+   "file": "ex/ex_close_grip_bench/figure.webp",
+   "bytes": 9838,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_close_grip_bench/1.webp",
    "bytes": 24788,
@@ -1135,6 +1586,17 @@
  ],
  "ex_crunch": [
   {
+   "file": "ex/ex_crunch/figure.webp",
+   "bytes": 10520,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_crunch/1.webp",
    "bytes": 11768,
    "w": 720,
@@ -1160,6 +1622,17 @@
   }
  ],
  "ex_lying_leg_raise": [
+  {
+   "file": "ex/ex_lying_leg_raise/figure.webp",
+   "bytes": 9894,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_lying_leg_raise/1.webp",
    "bytes": 13432,
@@ -1213,6 +1686,17 @@
  ],
  "ex_incline_crunch": [
   {
+   "file": "ex/ex_incline_crunch/figure.webp",
+   "bytes": 17218,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_incline_crunch/1.webp",
    "bytes": 15108,
    "w": 720,
@@ -1238,6 +1722,17 @@
   }
  ],
  "ex_cable_hammer_curl": [
+  {
+   "file": "ex/ex_cable_hammer_curl/figure.webp",
+   "bytes": 15004,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_cable_hammer_curl/1.webp",
    "bytes": 14796,
@@ -1265,6 +1760,17 @@
  ],
  "ex_bench_dip": [
   {
+   "file": "ex/ex_bench_dip/figure.webp",
+   "bytes": 14494,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_bench_dip/1.webp",
    "bytes": 14360,
    "w": 720,
@@ -1290,6 +1796,17 @@
   }
  ],
  "ex_reverse_barbell_row": [
+  {
+   "file": "ex/ex_reverse_barbell_row/figure.webp",
+   "bytes": 9846,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_reverse_barbell_row/1.webp",
    "bytes": 23826,
@@ -1317,6 +1834,17 @@
  ],
  "ex_rack_pull": [
   {
+   "file": "ex/ex_rack_pull/figure.webp",
+   "bytes": 11250,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_rack_pull/1.webp",
    "bytes": 14944,
    "w": 438,
@@ -1343,6 +1871,17 @@
  ],
  "ex_smith_incline_press": [
   {
+   "file": "ex/ex_smith_incline_press/figure.webp",
+   "bytes": 14170,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_smith_incline_press/1.webp",
    "bytes": 14098,
    "w": 446,
@@ -1368,6 +1907,17 @@
   }
  ],
  "ex_db_upright_row": [
+  {
+   "file": "ex/ex_db_upright_row/figure.webp",
+   "bytes": 14088,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_upright_row/1.webp",
    "bytes": 15920,
@@ -1449,6 +1999,17 @@
  ],
  "ex_smith_shoulder_press": [
   {
+   "file": "ex/ex_smith_shoulder_press/figure.webp",
+   "bytes": 15494,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_smith_shoulder_press/1.webp",
    "bytes": 29920,
    "w": 720,
@@ -1488,6 +2049,17 @@
   }
  ],
  "ex_box_squat": [
+  {
+   "file": "ex/ex_box_squat/figure.webp",
+   "bytes": 8686,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_box_squat/1.webp",
    "bytes": 27654,
@@ -1531,6 +2103,17 @@
  ],
  "ex_jumping_jacks": [
   {
+   "file": "ex/ex_jumping_jacks/figure.webp",
+   "bytes": 10790,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_jumping_jacks/1.webp",
    "bytes": 21060,
    "w": 720,
@@ -1559,6 +2142,17 @@
  ],
  "ex_pike_push_up": [
   {
+   "file": "ex/ex_pike_push_up/figure.webp",
+   "bytes": 12636,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_pike_push_up/1.webp",
    "bytes": 21492,
    "w": 720,
@@ -1573,6 +2167,17 @@
  ],
  "ex_bodyweight_squat": [
   {
+   "file": "ex/ex_bodyweight_squat/figure.webp",
+   "bytes": 11880,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_bodyweight_squat/1.webp",
    "bytes": 23958,
    "w": 720,
@@ -1586,6 +2191,17 @@
   }
  ],
  "ex_db_row_single": [
+  {
+   "file": "ex/ex_db_row_single/figure.webp",
+   "bytes": 12736,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_row_single/1.webp",
    "bytes": 32816,
@@ -1625,6 +2241,17 @@
  ],
  "ex_lat_pulldown_wide": [
   {
+   "file": "ex/ex_lat_pulldown_wide/figure.webp",
+   "bytes": 13720,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_lat_pulldown_wide/1.webp",
    "bytes": 47316,
    "w": 900,
@@ -1662,6 +2289,17 @@
   }
  ],
  "ex_cable_pullover": [
+  {
+   "file": "ex/ex_cable_pullover/figure.webp",
+   "bytes": 16396,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_cable_pullover/1.webp",
    "bytes": 35704,
@@ -1701,6 +2339,17 @@
  ],
  "ex_cable_lateral_raise": [
   {
+   "file": "ex/ex_cable_lateral_raise/figure.webp",
+   "bytes": 16956,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_cable_lateral_raise/1.webp",
    "bytes": 39498,
    "w": 860,
@@ -1714,6 +2363,17 @@
   }
  ],
  "ex_face_pull": [
+  {
+   "file": "ex/ex_face_pull/figure.webp",
+   "bytes": 16456,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_face_pull/1.webp",
    "bytes": 35504,
@@ -1753,6 +2413,17 @@
  ],
  "ex_triceps_rope_pushdown": [
   {
+   "file": "ex/ex_triceps_rope_pushdown/figure.webp",
+   "bytes": 16068,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_triceps_rope_pushdown/1.webp",
    "bytes": 31492,
    "w": 770,
@@ -1791,6 +2462,17 @@
  ],
  "ex_cable_crunch": [
   {
+   "file": "ex/ex_cable_crunch/figure.webp",
+   "bytes": 15692,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_cable_crunch/1.webp",
    "bytes": 28594,
    "w": 900,
@@ -1804,6 +2486,17 @@
   }
  ],
  "ex_wrist_curl_db": [
+  {
+   "file": "ex/ex_wrist_curl_db/figure.webp",
+   "bytes": 16754,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_wrist_curl_db/1.webp",
    "bytes": 24116,
@@ -1895,6 +2588,17 @@
  ],
  "ex_leg_press": [
   {
+   "file": "ex/ex_leg_press/figure.webp",
+   "bytes": 19096,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_leg_press/1.webp",
    "bytes": 78626,
    "w": 1024,
@@ -1933,6 +2637,17 @@
  ],
  "ex_calf_press_leg_press": [
   {
+   "file": "ex/ex_calf_press_leg_press/figure.webp",
+   "bytes": 19930,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_calf_press_leg_press/1.webp",
    "bytes": 41344,
    "w": 720,
@@ -1958,6 +2673,17 @@
   }
  ],
  "ex_leg_extension": [
+  {
+   "file": "ex/ex_leg_extension/figure.webp",
+   "bytes": 16338,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_leg_extension/1.webp",
    "bytes": 43820,
@@ -1997,6 +2723,17 @@
  ],
  "ex_bulgarian_split_squat": [
   {
+   "file": "ex/ex_bulgarian_split_squat/figure.webp",
+   "bytes": 12716,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_bulgarian_split_squat/1.webp",
    "bytes": 31978,
    "w": 900,
@@ -2034,6 +2771,17 @@
   }
  ],
  "ex_hip_thrust": [
+  {
+   "file": "ex/ex_hip_thrust/figure.webp",
+   "bytes": 12508,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_hip_thrust/1.webp",
    "bytes": 25114,
@@ -2073,6 +2821,17 @@
  ],
  "ex_farmers_walk": [
   {
+   "file": "ex/ex_farmers_walk/figure.webp",
+   "bytes": 13122,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_farmers_walk/1.webp",
    "bytes": 18406,
    "w": 403,
@@ -2111,6 +2870,17 @@
  ],
  "ex_triceps_overhead_cable": [
   {
+   "file": "ex/ex_triceps_overhead_cable/figure.webp",
+   "bytes": 9580,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_triceps_overhead_cable/1.webp",
    "bytes": 33272,
    "w": 900,
@@ -2148,6 +2918,17 @@
   }
  ],
  "ex_seated_calf_raise": [
+  {
+   "file": "ex/ex_seated_calf_raise/figure.webp",
+   "bytes": 13960,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_seated_calf_raise/1.webp",
    "bytes": 39566,
@@ -2239,6 +3020,17 @@
  ],
  "ex_chest_supported_db_row": [
   {
+   "file": "ex/ex_chest_supported_db_row/figure.webp",
+   "bytes": 15074,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_chest_supported_db_row/1.webp",
    "bytes": 42260,
    "w": 900,
@@ -2276,6 +3068,17 @@
   }
  ],
  "ex_machine_crunch": [
+  {
+   "file": "ex/ex_machine_crunch/figure.webp",
+   "bytes": 16550,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_machine_crunch/1.webp",
    "bytes": 61030,
@@ -2329,6 +3132,17 @@
  ],
  "ex_incline_db_fly": [
   {
+   "file": "ex/ex_incline_db_fly/figure.webp",
+   "bytes": 12790,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_incline_db_fly/1.webp",
    "bytes": 43610,
    "w": 900,
@@ -2366,6 +3180,17 @@
   }
  ],
  "ex_push_up": [
+  {
+   "file": "ex/ex_push_up/figure.webp",
+   "bytes": 9112,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_push_up/1.webp",
    "bytes": 16804,
@@ -2443,6 +3268,17 @@
  ],
  "ex_deadlift": [
   {
+   "file": "ex/ex_deadlift/figure.webp",
+   "bytes": 10598,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_deadlift/1.webp",
    "bytes": 54034,
    "w": 953,
@@ -2481,6 +3317,17 @@
  ],
  "ex_back_squat": [
   {
+   "file": "ex/ex_back_squat/figure.webp",
+   "bytes": 8664,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_back_squat/1.webp",
    "bytes": 34916,
    "w": 720,
@@ -2506,6 +3353,17 @@
   }
  ],
  "ex_goblet_squat": [
+  {
+   "file": "ex/ex_goblet_squat/figure.webp",
+   "bytes": 12932,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_goblet_squat/1.webp",
    "bytes": 32328,
@@ -2545,6 +3403,17 @@
  ],
  "ex_standing_calf_raise": [
   {
+   "file": "ex/ex_standing_calf_raise/figure.webp",
+   "bytes": 14810,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_standing_calf_raise/1.webp",
    "bytes": 34722,
    "w": 813,
@@ -2582,6 +3451,17 @@
   }
  ],
  "ex_hip_abduction": [
+  {
+   "file": "ex/ex_hip_abduction/figure.webp",
+   "bytes": 11824,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_hip_abduction/1.webp",
    "bytes": 53406,
@@ -2621,6 +3501,17 @@
  ],
  "ex_glute_kickback_cable": [
   {
+   "file": "ex/ex_glute_kickback_cable/figure.webp",
+   "bytes": 15696,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_glute_kickback_cable/1.webp",
    "bytes": 33694,
    "w": 871,
@@ -2658,6 +3549,17 @@
   }
  ],
  "ex_arnold_press": [
+  {
+   "file": "ex/ex_arnold_press/figure.webp",
+   "bytes": 11046,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_arnold_press/1.webp",
    "bytes": 42112,
@@ -2697,6 +3599,17 @@
  ],
  "ex_upright_row": [
   {
+   "file": "ex/ex_upright_row/figure.webp",
+   "bytes": 10576,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_upright_row/1.webp",
    "bytes": 32142,
    "w": 900,
@@ -2710,6 +3623,17 @@
   }
  ],
  "ex_reverse_pec_deck": [
+  {
+   "file": "ex/ex_reverse_pec_deck/figure.webp",
+   "bytes": 15800,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_reverse_pec_deck/1.webp",
    "bytes": 45818,
@@ -2749,6 +3673,17 @@
  ],
  "ex_triceps_pushdown_bar": [
   {
+   "file": "ex/ex_triceps_pushdown_bar/figure.webp",
+   "bytes": 15508,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_triceps_pushdown_bar/1.webp",
    "bytes": 33142,
    "w": 780,
@@ -2786,6 +3721,17 @@
   }
  ],
  "ex_db_kickback": [
+  {
+   "file": "ex/ex_db_kickback/figure.webp",
+   "bytes": 13740,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_kickback/1.webp",
    "bytes": 31796,
@@ -2863,6 +3809,17 @@
  ],
  "ex_side_plank": [
   {
+   "file": "ex/ex_side_plank/figure.webp",
+   "bytes": 12208,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_side_plank/1.webp",
    "bytes": 24308,
    "w": 847,
@@ -2900,6 +3857,17 @@
   }
  ],
  "ex_db_overhead_triceps": [
+  {
+   "file": "ex/ex_db_overhead_triceps/figure.webp",
+   "bytes": 12972,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_overhead_triceps/1.webp",
    "bytes": 28554,
@@ -2939,6 +3907,17 @@
  ],
  "ex_diamond_push_up": [
   {
+   "file": "ex/ex_diamond_push_up/figure.webp",
+   "bytes": 8820,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_diamond_push_up/1.webp",
    "bytes": 23564,
    "w": 900,
@@ -2976,6 +3955,17 @@
   }
  ],
  "ex_wide_push_up": [
+  {
+   "file": "ex/ex_wide_push_up/figure.webp",
+   "bytes": 8752,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_wide_push_up/1.webp",
    "bytes": 23838,
@@ -3015,6 +4005,17 @@
  ],
  "ex_decline_push_up": [
   {
+   "file": "ex/ex_decline_push_up/figure.webp",
+   "bytes": 10252,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_decline_push_up/1.webp",
    "bytes": 18986,
    "w": 900,
@@ -3028,6 +4029,17 @@
   }
  ],
  "ex_incline_push_up": [
+  {
+   "file": "ex/ex_incline_push_up/figure.webp",
+   "bytes": 9256,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_incline_push_up/1.webp",
    "bytes": 25938,
@@ -3043,6 +4055,17 @@
  ],
  "ex_knee_push_up": [
   {
+   "file": "ex/ex_knee_push_up/figure.webp",
+   "bytes": 9804,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_knee_push_up/1.webp",
    "bytes": 20918,
    "w": 900,
@@ -3056,6 +4079,17 @@
   }
  ],
  "ex_floor_press": [
+  {
+   "file": "ex/ex_floor_press/figure.webp",
+   "bytes": 12056,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_floor_press/1.webp",
    "bytes": 28636,
@@ -3094,6 +4128,17 @@
   }
  ],
  "ex_decline_db_press": [
+  {
+   "file": "ex/ex_decline_db_press/figure.webp",
+   "bytes": 16728,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_decline_db_press/1.webp",
    "bytes": 38976,
@@ -3209,6 +4254,17 @@
  ],
  "ex_machine_incline_press": [
   {
+   "file": "ex/ex_machine_incline_press/figure.webp",
+   "bytes": 17706,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_machine_incline_press/1.webp",
    "bytes": 57134,
    "w": 900,
@@ -3223,6 +4279,17 @@
  ],
  "ex_single_arm_cable_press": [
   {
+   "file": "ex/ex_single_arm_cable_press/figure.webp",
+   "bytes": 9952,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_single_arm_cable_press/1.webp",
    "bytes": 29366,
    "w": 900,
@@ -3236,6 +4303,17 @@
   }
  ],
  "ex_landmine_press": [
+  {
+   "file": "ex/ex_landmine_press/figure.webp",
+   "bytes": 10362,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_landmine_press/1.webp",
    "bytes": 29974,
@@ -3279,6 +4357,17 @@
  ],
  "ex_barbell_front_raise": [
   {
+   "file": "ex/ex_barbell_front_raise/figure.webp",
+   "bytes": 9070,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_barbell_front_raise/1.webp",
    "bytes": 28296,
    "w": 749,
@@ -3292,6 +4381,17 @@
   }
  ],
  "ex_plate_front_raise": [
+  {
+   "file": "ex/ex_plate_front_raise/figure.webp",
+   "bytes": 11276,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_plate_front_raise/1.webp",
    "bytes": 31796,
@@ -3331,6 +4431,17 @@
  ],
  "ex_cable_front_raise": [
   {
+   "file": "ex/ex_cable_front_raise/figure.webp",
+   "bytes": 9576,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_cable_front_raise/1.webp",
    "bytes": 35616,
    "w": 900,
@@ -3344,6 +4455,17 @@
   }
  ],
  "ex_lateral_raise_machine": [
+  {
+   "file": "ex/ex_lateral_raise_machine/figure.webp",
+   "bytes": 11474,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_lateral_raise_machine/1.webp",
    "bytes": 49782,
@@ -3373,6 +4495,17 @@
  ],
  "ex_cable_upright_row": [
   {
+   "file": "ex/ex_cable_upright_row/figure.webp",
+   "bytes": 16314,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_cable_upright_row/1.webp",
    "bytes": 38414,
    "w": 884,
@@ -3400,6 +4533,17 @@
   }
  ],
  "ex_cable_external_rotation": [
+  {
+   "file": "ex/ex_cable_external_rotation/figure.webp",
+   "bytes": 18682,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_cable_external_rotation/1.webp",
    "bytes": 39018,
@@ -3439,6 +4583,17 @@
  ],
  "ex_db_skull_crusher": [
   {
+   "file": "ex/ex_db_skull_crusher/figure.webp",
+   "bytes": 16524,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_db_skull_crusher/1.webp",
    "bytes": 26426,
    "w": 900,
@@ -3476,6 +4631,17 @@
   }
  ],
  "ex_jm_press": [
+  {
+   "file": "ex/ex_jm_press/figure.webp",
+   "bytes": 9646,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_jm_press/1.webp",
    "bytes": 36326,
@@ -3553,6 +4719,17 @@
  ],
  "ex_reverse_grip_pushdown": [
   {
+   "file": "ex/ex_reverse_grip_pushdown/figure.webp",
+   "bytes": 15560,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_reverse_grip_pushdown/1.webp",
    "bytes": 35664,
    "w": 720,
@@ -3616,6 +4793,17 @@
   }
  ],
  "ex_dip_machine": [
+  {
+   "file": "ex/ex_dip_machine/figure.webp",
+   "bytes": 12146,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_dip_machine/1.webp",
    "bytes": 50388,
@@ -3707,6 +4895,17 @@
  ],
  "ex_dead_hang": [
   {
+   "file": "ex/ex_dead_hang/figure.webp",
+   "bytes": 10432,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_dead_hang/1.webp",
    "bytes": 15106,
    "w": 450,
@@ -3720,6 +4919,17 @@
   }
  ],
  "ex_band_assisted_pull_up": [
+  {
+   "file": "ex/ex_band_assisted_pull_up/figure.webp",
+   "bytes": 8084,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_band_assisted_pull_up/1.webp",
    "bytes": 24186,
@@ -3746,6 +4956,17 @@
   }
  ],
  "ex_scapular_pull_up": [
+  {
+   "file": "ex/ex_scapular_pull_up/figure.webp",
+   "bytes": 10464,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_scapular_pull_up/1.webp",
    "bytes": 26602,
@@ -3785,6 +5006,17 @@
  ],
  "ex_inverted_row": [
   {
+   "file": "ex/ex_inverted_row/figure.webp",
+   "bytes": 11538,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_inverted_row/1.webp",
    "bytes": 39620,
    "w": 900,
@@ -3798,6 +5030,17 @@
   }
  ],
  "ex_neutral_grip_pull_up": [
+  {
+   "file": "ex/ex_neutral_grip_pull_up/figure.webp",
+   "bytes": 7390,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_neutral_grip_pull_up/1.webp",
    "bytes": 31454,
@@ -3837,6 +5080,17 @@
  ],
  "ex_pendlay_row": [
   {
+   "file": "ex/ex_pendlay_row/figure.webp",
+   "bytes": 8450,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_pendlay_row/1.webp",
    "bytes": 40220,
    "w": 900,
@@ -3850,6 +5104,17 @@
   }
  ],
  "ex_single_arm_cable_row": [
+  {
+   "file": "ex/ex_single_arm_cable_row/figure.webp",
+   "bytes": 18390,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_single_arm_cable_row/1.webp",
    "bytes": 27720,
@@ -3888,6 +5153,17 @@
   }
  ],
  "ex_single_arm_lat_pulldown": [
+  {
+   "file": "ex/ex_single_arm_lat_pulldown/figure.webp",
+   "bytes": 13956,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_single_arm_lat_pulldown/1.webp",
    "bytes": 34916,
@@ -3965,6 +5241,17 @@
  ],
  "ex_bent_over_db_row": [
   {
+   "file": "ex/ex_bent_over_db_row/figure.webp",
+   "bytes": 14132,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_bent_over_db_row/1.webp",
    "bytes": 40380,
    "w": 889,
@@ -4041,6 +5328,17 @@
  ],
  "ex_smith_row": [
   {
+   "file": "ex/ex_smith_row/figure.webp",
+   "bytes": 14902,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_smith_row/1.webp",
    "bytes": 51322,
    "w": 900,
@@ -4078,6 +5376,17 @@
   }
  ],
  "ex_band_row": [
+  {
+   "file": "ex/ex_band_row/figure.webp",
+   "bytes": 16202,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_band_row/1.webp",
    "bytes": 26620,
@@ -4183,6 +5492,17 @@
  ],
  "ex_reverse_barbell_curl": [
   {
+   "file": "ex/ex_reverse_barbell_curl/figure.webp",
+   "bytes": 9134,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_reverse_barbell_curl/1.webp",
    "bytes": 32230,
    "w": 715,
@@ -4221,6 +5541,17 @@
  ],
  "ex_ez_bar_curl": [
   {
+   "file": "ex/ex_ez_bar_curl/figure.webp",
+   "bytes": 11510,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_ez_bar_curl/1.webp",
    "bytes": 39304,
    "w": 886,
@@ -4258,6 +5589,17 @@
   }
  ],
  "ex_incline_db_curl": [
+  {
+   "file": "ex/ex_incline_db_curl/figure.webp",
+   "bytes": 17002,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_incline_db_curl/1.webp",
    "bytes": 46346,
@@ -4334,6 +5676,17 @@
   }
  ],
  "ex_zottman_curl": [
+  {
+   "file": "ex/ex_zottman_curl/figure.webp",
+   "bytes": 12020,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_zottman_curl/1.webp",
    "bytes": 29598,
@@ -4475,6 +5828,17 @@
  ],
  "ex_band_curl": [
   {
+   "file": "ex/ex_band_curl/figure.webp",
+   "bytes": 12620,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_band_curl/1.webp",
    "bytes": 37668,
    "w": 742,
@@ -4529,6 +5893,17 @@
  ],
  "ex_wrist_roller": [
   {
+   "file": "ex/ex_wrist_roller/figure.webp",
+   "bytes": 11224,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_wrist_roller/1.webp",
    "bytes": 35682,
    "w": 880,
@@ -4566,6 +5941,17 @@
   }
  ],
  "ex_plate_pinch": [
+  {
+   "file": "ex/ex_plate_pinch/figure.webp",
+   "bytes": 14828,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_plate_pinch/1.webp",
    "bytes": 17546,
@@ -4618,6 +6004,17 @@
   }
  ],
  "ex_barbell_wrist_curl": [
+  {
+   "file": "ex/ex_barbell_wrist_curl/figure.webp",
+   "bytes": 7510,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_barbell_wrist_curl/1.webp",
    "bytes": 23654,
@@ -4721,6 +6118,17 @@
  ],
  "ex_wall_sit": [
   {
+   "file": "ex/ex_wall_sit/figure.webp",
+   "bytes": 9270,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_wall_sit/1.webp",
    "bytes": 33362,
    "w": 770,
@@ -4734,6 +6142,17 @@
   }
  ],
  "ex_sumo_squat_db": [
+  {
+   "file": "ex/ex_sumo_squat_db/figure.webp",
+   "bytes": 13646,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_sumo_squat_db/1.webp",
    "bytes": 32762,
@@ -4786,6 +6205,17 @@
   }
  ],
  "ex_reverse_lunge_db": [
+  {
+   "file": "ex/ex_reverse_lunge_db/figure.webp",
+   "bytes": 12882,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_reverse_lunge_db/1.webp",
    "bytes": 30468,
@@ -4917,6 +6347,17 @@
  ],
  "ex_pistol_squat": [
   {
+   "file": "ex/ex_pistol_squat/figure.webp",
+   "bytes": 10144,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_pistol_squat/1.webp",
    "bytes": 29802,
    "w": 900,
@@ -4955,6 +6396,17 @@
  ],
  "ex_sissy_squat": [
   {
+   "file": "ex/ex_sissy_squat/figure.webp",
+   "bytes": 11820,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_sissy_squat/1.webp",
    "bytes": 34030,
    "w": 890,
@@ -4968,6 +6420,17 @@
   }
  ],
  "ex_reverse_hack_squat": [
+  {
+   "file": "ex/ex_reverse_hack_squat/figure.webp",
+   "bytes": 13836,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_reverse_hack_squat/1.webp",
    "bytes": 52688,
@@ -4983,6 +6446,17 @@
  ],
  "ex_single_leg_press": [
   {
+   "file": "ex/ex_single_leg_press/figure.webp",
+   "bytes": 15050,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_single_leg_press/1.webp",
    "bytes": 48578,
    "w": 900,
@@ -4996,6 +6470,17 @@
   }
  ],
  "ex_jump_squat": [
+  {
+   "file": "ex/ex_jump_squat/figure.webp",
+   "bytes": 10956,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_jump_squat/1.webp",
    "bytes": 25630,
@@ -5073,6 +6558,17 @@
  ],
  "ex_box_jump": [
   {
+   "file": "ex/ex_box_jump/figure.webp",
+   "bytes": 9312,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_box_jump/1.webp",
    "bytes": 27544,
    "w": 900,
@@ -5110,6 +6606,17 @@
   }
  ],
  "ex_trap_bar_deadlift": [
+  {
+   "file": "ex/ex_trap_bar_deadlift/figure.webp",
+   "bytes": 11186,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_trap_bar_deadlift/1.webp",
    "bytes": 38730,
@@ -5187,6 +6694,17 @@
  ],
  "ex_single_leg_rdl": [
   {
+   "file": "ex/ex_single_leg_rdl/figure.webp",
+   "bytes": 12698,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_single_leg_rdl/1.webp",
    "bytes": 26624,
    "w": 900,
@@ -5201,6 +6719,17 @@
  ],
  "ex_kb_swing": [
   {
+   "file": "ex/ex_kb_swing/figure.webp",
+   "bytes": 10486,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_kb_swing/1.webp",
    "bytes": 30078,
    "w": 871,
@@ -5214,6 +6743,17 @@
   }
  ],
  "ex_cable_pull_through": [
+  {
+   "file": "ex/ex_cable_pull_through/figure.webp",
+   "bytes": 9608,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_cable_pull_through/1.webp",
    "bytes": 35272,
@@ -5253,6 +6793,17 @@
  ],
  "ex_nordic_curl": [
   {
+   "file": "ex/ex_nordic_curl/figure.webp",
+   "bytes": 9556,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_nordic_curl/1.webp",
    "bytes": 25498,
    "w": 900,
@@ -5290,6 +6841,17 @@
   }
  ],
  "ex_glute_bridge": [
+  {
+   "file": "ex/ex_glute_bridge/figure.webp",
+   "bytes": 11468,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_glute_bridge/1.webp",
    "bytes": 17962,
@@ -5329,6 +6891,17 @@
  ],
  "ex_single_leg_glute_bridge": [
   {
+   "file": "ex/ex_single_leg_glute_bridge/figure.webp",
+   "bytes": 11764,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_single_leg_glute_bridge/1.webp",
    "bytes": 20436,
    "w": 900,
@@ -5367,6 +6940,17 @@
  ],
  "ex_hip_thrust_machine": [
   {
+   "file": "ex/ex_hip_thrust_machine/figure.webp",
+   "bytes": 11554,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_hip_thrust_machine/1.webp",
    "bytes": 38132,
    "w": 900,
@@ -5380,6 +6964,17 @@
   }
  ],
  "ex_glute_kickback_machine": [
+  {
+   "file": "ex/ex_glute_kickback_machine/figure.webp",
+   "bytes": 14268,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_glute_kickback_machine/1.webp",
    "bytes": 47710,
@@ -5409,6 +7004,17 @@
  ],
  "ex_cable_hip_abduction": [
   {
+   "file": "ex/ex_cable_hip_abduction/figure.webp",
+   "bytes": 18624,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_cable_hip_abduction/1.webp",
    "bytes": 31506,
    "w": 900,
@@ -5422,6 +7028,17 @@
   }
  ],
  "ex_hip_adduction": [
+  {
+   "file": "ex/ex_hip_adduction/figure.webp",
+   "bytes": 10834,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_hip_adduction/1.webp",
    "bytes": 53972,
@@ -5527,6 +7144,17 @@
  ],
  "ex_single_leg_calf_raise": [
   {
+   "file": "ex/ex_single_leg_calf_raise/figure.webp",
+   "bytes": 10878,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_single_leg_calf_raise/1.webp",
    "bytes": 27590,
    "w": 716,
@@ -5541,6 +7169,17 @@
  ],
  "ex_cable_side_bend": [
   {
+   "file": "ex/ex_cable_side_bend/figure.webp",
+   "bytes": 17644,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_cable_side_bend/1.webp",
    "bytes": 63392,
    "w": 1024,
@@ -5554,6 +7193,17 @@
   }
  ],
  "ex_db_side_bend": [
+  {
+   "file": "ex/ex_db_side_bend/figure.webp",
+   "bytes": 12626,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_side_bend/1.webp",
    "bytes": 34218,
@@ -5592,6 +7242,17 @@
   }
  ],
  "ex_cable_woodchopper": [
+  {
+   "file": "ex/ex_cable_woodchopper/figure.webp",
+   "bytes": 15644,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_cable_woodchopper/1.webp",
    "bytes": 33566,
@@ -5645,6 +7306,17 @@
  ],
  "ex_hollow_hold": [
   {
+   "file": "ex/ex_hollow_hold/figure.webp",
+   "bytes": 8348,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_hollow_hold/1.webp",
    "bytes": 16046,
    "w": 900,
@@ -5658,6 +7330,17 @@
   }
  ],
  "ex_dead_bug": [
+  {
+   "file": "ex/ex_dead_bug/figure.webp",
+   "bytes": 8756,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_dead_bug/1.webp",
    "bytes": 19084,
@@ -5697,6 +7380,17 @@
  ],
  "ex_bird_dog": [
   {
+   "file": "ex/ex_bird_dog/figure.webp",
+   "bytes": 8894,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_bird_dog/1.webp",
    "bytes": 16646,
    "w": 900,
@@ -5710,6 +7404,17 @@
   }
  ],
  "ex_superman": [
+  {
+   "file": "ex/ex_superman/figure.webp",
+   "bytes": 9300,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_superman/1.webp",
    "bytes": 11702,
@@ -5748,6 +7453,17 @@
   }
  ],
  "ex_v_up": [
+  {
+   "file": "ex/ex_v_up/figure.webp",
+   "bytes": 7230,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_v_up/1.webp",
    "bytes": 18774,
@@ -5825,6 +7541,17 @@
  ],
  "ex_bicycle_crunch": [
   {
+   "file": "ex/ex_bicycle_crunch/figure.webp",
+   "bytes": 7798,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_bicycle_crunch/1.webp",
    "bytes": 21164,
    "w": 900,
@@ -5901,6 +7628,17 @@
  ],
  "ex_reverse_crunch": [
   {
+   "file": "ex/ex_reverse_crunch/figure.webp",
+   "bytes": 9538,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_reverse_crunch/1.webp",
    "bytes": 18540,
    "w": 900,
@@ -5967,6 +7705,17 @@
  ],
  "ex_mountain_climber": [
   {
+   "file": "ex/ex_mountain_climber/figure.webp",
+   "bytes": 10184,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_mountain_climber/1.webp",
    "bytes": 18718,
    "w": 900,
@@ -6009,6 +7758,17 @@
  ],
  "ex_turkish_get_up": [
   {
+   "file": "ex/ex_turkish_get_up/figure.webp",
+   "bytes": 10384,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_turkish_get_up/1.webp",
    "bytes": 27440,
    "w": 900,
@@ -6047,6 +7807,17 @@
  ],
  "ex_suitcase_carry": [
   {
+   "file": "ex/ex_suitcase_carry/figure.webp",
+   "bytes": 12588,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_suitcase_carry/1.webp",
    "bytes": 17080,
    "w": 285,
@@ -6075,6 +7846,17 @@
  ],
  "ex_burpee": [
   {
+   "file": "ex/ex_burpee/figure.webp",
+   "bytes": 8752,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_burpee/1.webp",
    "bytes": 22404,
    "w": 886,
@@ -6088,6 +7870,17 @@
   }
  ],
  "ex_jump_rope": [
+  {
+   "file": "ex/ex_jump_rope/figure.webp",
+   "bytes": 12724,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_jump_rope/1.webp",
    "bytes": 30218,
@@ -6127,6 +7920,17 @@
  ],
  "ex_battle_ropes": [
   {
+   "file": "ex/ex_battle_ropes/figure.webp",
+   "bytes": 11028,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_battle_ropes/1.webp",
    "bytes": 36122,
    "w": 900,
@@ -6154,6 +7958,17 @@
   }
  ],
  "ex_bear_crawl": [
+  {
+   "file": "ex/ex_bear_crawl/figure.webp",
+   "bytes": 10904,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_bear_crawl/1.webp",
    "bytes": 25996,
@@ -6423,6 +8238,17 @@
  ],
  "ex_cat_cow": [
   {
+   "file": "ex/ex_cat_cow/figure.webp",
+   "bytes": 10226,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_cat_cow/1.webp",
    "bytes": 23558,
    "w": 900,
@@ -6488,6 +8314,17 @@
   }
  ],
  "ex_worlds_greatest_stretch": [
+  {
+   "file": "ex/ex_worlds_greatest_stretch/figure.webp",
+   "bytes": 10628,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_worlds_greatest_stretch/1.webp",
    "bytes": 20488,
@@ -6607,6 +8444,17 @@
  ],
  "ex_lat_pulldown_neutral": [
   {
+   "file": "ex/ex_lat_pulldown_neutral/figure.webp",
+   "bytes": 12490,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_lat_pulldown_neutral/1.webp",
    "bytes": 14682,
    "w": 512,
@@ -6633,6 +8481,17 @@
  ],
  "ex_cable_kickback": [
   {
+   "file": "ex/ex_cable_kickback/figure.webp",
+   "bytes": 17006,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_cable_kickback/1.webp",
    "bytes": 12134,
    "w": 512,
@@ -6658,6 +8517,17 @@
   }
  ],
  "ex_bayesian_curl": [
+  {
+   "file": "ex/ex_bayesian_curl/figure.webp",
+   "bytes": 9526,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_bayesian_curl/1.webp",
    "bytes": 27662,
@@ -6893,6 +8763,17 @@
  ],
  "ex_db_floor_press": [
   {
+   "file": "ex/ex_db_floor_press/figure.webp",
+   "bytes": 12060,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_db_floor_press/1.webp",
    "bytes": 17594,
    "w": 720,
@@ -6918,6 +8799,17 @@
   }
  ],
  "ex_db_deadlift": [
+  {
+   "file": "ex/ex_db_deadlift/figure.webp",
+   "bytes": 12666,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_deadlift/1.webp",
    "bytes": 12848,
@@ -6997,6 +8889,17 @@
  ],
  "ex_bw_single_leg_calf_raise": [
   {
+   "file": "ex/ex_bw_single_leg_calf_raise/figure.webp",
+   "bytes": 10810,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_bw_single_leg_calf_raise/1.webp",
    "bytes": 14378,
    "w": 540,
@@ -7048,6 +8951,17 @@
   }
  ],
  "ex_db_leg_curl": [
+  {
+   "file": "ex/ex_db_leg_curl/figure.webp",
+   "bytes": 12474,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_db_leg_curl/1.webp",
    "bytes": 14340,
@@ -7101,6 +9015,17 @@
  ],
  "ex_bw_reverse_lunge": [
   {
+   "file": "ex/ex_bw_reverse_lunge/figure.webp",
+   "bytes": 11514,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_bw_reverse_lunge/1.webp",
    "bytes": 12118,
    "w": 540,
@@ -7126,6 +9051,17 @@
   }
  ],
  "ex_bw_bulgarian_split_squat": [
+  {
+   "file": "ex/ex_bw_bulgarian_split_squat/figure.webp",
+   "bytes": 13318,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_bw_bulgarian_split_squat/1.webp",
    "bytes": 15558,
@@ -7179,6 +9115,17 @@
  ],
  "ex_cossack_squat": [
   {
+   "file": "ex/ex_cossack_squat/figure.webp",
+   "bytes": 12666,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_cossack_squat/1.webp",
    "bytes": 15864,
    "w": 541,
@@ -7204,6 +9151,17 @@
   }
  ],
  "ex_bw_single_leg_hip_thrust": [
+  {
+   "file": "ex/ex_bw_single_leg_hip_thrust/figure.webp",
+   "bytes": 9784,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_bw_single_leg_hip_thrust/1.webp",
    "bytes": 15886,
@@ -7347,6 +9305,17 @@
  ],
  "ex_archer_push_up": [
   {
+   "file": "ex/ex_archer_push_up/figure.webp",
+   "bytes": 8346,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_archer_push_up/1.webp",
    "bytes": 16470,
    "w": 720,
@@ -7477,6 +9446,17 @@
  ],
  "ex_trx_row": [
   {
+   "file": "ex/ex_trx_row/figure.webp",
+   "bytes": 9582,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_trx_row/1.webp",
    "bytes": 14838,
    "w": 540,
@@ -7502,6 +9482,17 @@
   }
  ],
  "ex_trx_biceps_curl": [
+  {
+   "file": "ex/ex_trx_biceps_curl/figure.webp",
+   "bytes": 8258,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_trx_biceps_curl/1.webp",
    "bytes": 14268,
@@ -7529,6 +9520,17 @@
  ],
  "ex_trx_face_pull": [
   {
+   "file": "ex/ex_trx_face_pull/figure.webp",
+   "bytes": 9834,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_trx_face_pull/1.webp",
    "bytes": 15066,
    "w": 540,
@@ -7554,6 +9556,17 @@
   }
  ],
  "ex_trx_y_fly": [
+  {
+   "file": "ex/ex_trx_y_fly/figure.webp",
+   "bytes": 9822,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_trx_y_fly/1.webp",
    "bytes": 14396,
@@ -7581,6 +9594,17 @@
  ],
  "ex_trx_t_fly": [
   {
+   "file": "ex/ex_trx_t_fly/figure.webp",
+   "bytes": 11078,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_trx_t_fly/1.webp",
    "bytes": 15874,
    "w": 540,
@@ -7607,6 +9631,17 @@
  ],
  "ex_trx_chest_press": [
   {
+   "file": "ex/ex_trx_chest_press/figure.webp",
+   "bytes": 9828,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_trx_chest_press/1.webp",
    "bytes": 15834,
    "w": 540,
@@ -7632,6 +9667,17 @@
   }
  ],
  "ex_trx_triceps_extension": [
+  {
+   "file": "ex/ex_trx_triceps_extension/figure.webp",
+   "bytes": 7996,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_trx_triceps_extension/1.webp",
    "bytes": 15864,
@@ -7684,6 +9730,17 @@
   }
  ],
  "ex_trx_squat": [
+  {
+   "file": "ex/ex_trx_squat/figure.webp",
+   "bytes": 7734,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_trx_squat/1.webp",
    "bytes": 13920,
@@ -7763,6 +9820,17 @@
  ],
  "ex_trx_knee_tuck": [
   {
+   "file": "ex/ex_trx_knee_tuck/figure.webp",
+   "bytes": 10352,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_trx_knee_tuck/1.webp",
    "bytes": 14014,
    "w": 720,
@@ -7788,6 +9856,17 @@
   }
  ],
  "ex_trx_pike": [
+  {
+   "file": "ex/ex_trx_pike/figure.webp",
+   "bytes": 11078,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_trx_pike/1.webp",
    "bytes": 14174,
@@ -7841,6 +9920,17 @@
  ],
  "ex_trx_hamstring_curl": [
   {
+   "file": "ex/ex_trx_hamstring_curl/figure.webp",
+   "bytes": 10934,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
+  {
    "file": "ex/ex_trx_hamstring_curl/1.webp",
    "bytes": 14448,
    "w": 720,
@@ -7866,6 +9956,17 @@
   }
  ],
  "ex_trx_lunge": [
+  {
+   "file": "ex/ex_trx_lunge/figure.webp",
+   "bytes": 7294,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  },
   {
    "file": "ex/ex_trx_lunge/1.webp",
    "bytes": 15106,
@@ -8357,6 +10458,1384 @@
    "source": "https://github.com/MehrdadNsr/vazne-media",
    "wger_exercise": null,
    "ai": false
+  }
+ ],
+ "ex_smith_decline_press": [
+  {
+   "file": "ex/ex_smith_decline_press/figure.webp",
+   "bytes": 23256,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_decline_press_machine": [
+  {
+   "file": "ex/ex_decline_press_machine/figure.webp",
+   "bytes": 16264,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_high_cable_fly": [
+  {
+   "file": "ex/ex_high_cable_fly/figure.webp",
+   "bytes": 15190,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_cable_chest_press": [
+  {
+   "file": "ex/ex_cable_chest_press/figure.webp",
+   "bytes": 8980,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_single_arm_cable_fly": [
+  {
+   "file": "ex/ex_single_arm_cable_fly/figure.webp",
+   "bytes": 17734,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_decline_db_fly": [
+  {
+   "file": "ex/ex_decline_db_fly/figure.webp",
+   "bytes": 14680,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_wide_grip_bench": [
+  {
+   "file": "ex/ex_wide_grip_bench/figure.webp",
+   "bytes": 10362,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_reverse_grip_bench": [
+  {
+   "file": "ex/ex_reverse_grip_bench/figure.webp",
+   "bytes": 10098,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_kb_floor_press": [
+  {
+   "file": "ex/ex_kb_floor_press/figure.webp",
+   "bytes": 11332,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_trx_chest_fly": [
+  {
+   "file": "ex/ex_trx_chest_fly/figure.webp",
+   "bytes": 10628,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_hang_clean": [
+  {
+   "file": "ex/ex_hang_clean/figure.webp",
+   "bytes": 8922,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_hang_power_clean": [
+  {
+   "file": "ex/ex_hang_power_clean/figure.webp",
+   "bytes": 9658,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_clean_and_jerk": [
+  {
+   "file": "ex/ex_clean_and_jerk/figure.webp",
+   "bytes": 10454,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_clean_and_press": [
+  {
+   "file": "ex/ex_clean_and_press/figure.webp",
+   "bytes": 10524,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_push_jerk": [
+  {
+   "file": "ex/ex_push_jerk/figure.webp",
+   "bytes": 10358,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_split_jerk": [
+  {
+   "file": "ex/ex_split_jerk/figure.webp",
+   "bytes": 10284,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_snatch": [
+  {
+   "file": "ex/ex_snatch/figure.webp",
+   "bytes": 11374,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_power_snatch": [
+  {
+   "file": "ex/ex_power_snatch/figure.webp",
+   "bytes": 11402,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_hang_snatch": [
+  {
+   "file": "ex/ex_hang_snatch/figure.webp",
+   "bytes": 10504,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_snatch_pull": [
+  {
+   "file": "ex/ex_snatch_pull/figure.webp",
+   "bytes": 11212,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_thruster": [
+  {
+   "file": "ex/ex_thruster/figure.webp",
+   "bytes": 9386,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_db_thruster": [
+  {
+   "file": "ex/ex_db_thruster/figure.webp",
+   "bytes": 11072,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_db_snatch": [
+  {
+   "file": "ex/ex_db_snatch/figure.webp",
+   "bytes": 10528,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_kb_windmill": [
+  {
+   "file": "ex/ex_kb_windmill/figure.webp",
+   "bytes": 11550,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_smith_close_grip_bench": [
+  {
+   "file": "ex/ex_smith_close_grip_bench/figure.webp",
+   "bytes": 12290,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_tate_press": [
+  {
+   "file": "ex/ex_tate_press/figure.webp",
+   "bytes": 17410,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_single_arm_overhead_cable": [
+  {
+   "file": "ex/ex_single_arm_overhead_cable/figure.webp",
+   "bytes": 9890,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_cross_cable_triceps": [
+  {
+   "file": "ex/ex_cross_cable_triceps/figure.webp",
+   "bytes": 17742,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_machine_triceps_extension": [
+  {
+   "file": "ex/ex_machine_triceps_extension/figure.webp",
+   "bytes": 21546,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_z_press": [
+  {
+   "file": "ex/ex_z_press/figure.webp",
+   "bytes": 9148,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_bradford_press": [
+  {
+   "file": "ex/ex_bradford_press/figure.webp",
+   "bytes": 10354,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_band_overhead_press": [
+  {
+   "file": "ex/ex_band_overhead_press/figure.webp",
+   "bytes": 12666,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_band_lateral_raise": [
+  {
+   "file": "ex/ex_band_lateral_raise/figure.webp",
+   "bytes": 17652,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_band_external_rotation": [
+  {
+   "file": "ex/ex_band_external_rotation/figure.webp",
+   "bytes": 12544,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_kb_halo": [
+  {
+   "file": "ex/ex_kb_halo/figure.webp",
+   "bytes": 12004,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_trap_bar_shrug": [
+  {
+   "file": "ex/ex_trap_bar_shrug/figure.webp",
+   "bytes": 10958,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_sit_up": [
+  {
+   "file": "ex/ex_sit_up/figure.webp",
+   "bytes": 10180,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_hanging_knee_raise": [
+  {
+   "file": "ex/ex_hanging_knee_raise/figure.webp",
+   "bytes": 8718,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_toes_to_bar": [
+  {
+   "file": "ex/ex_toes_to_bar/figure.webp",
+   "bytes": 7380,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_ball_leg_curl": [
+  {
+   "file": "ex/ex_ball_leg_curl/figure.webp",
+   "bytes": 11880,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_body_saw": [
+  {
+   "file": "ex/ex_body_saw/figure.webp",
+   "bytes": 7564,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_trx_side_plank": [
+  {
+   "file": "ex/ex_trx_side_plank/figure.webp",
+   "bytes": 9174,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_trx_body_saw": [
+  {
+   "file": "ex/ex_trx_body_saw/figure.webp",
+   "bytes": 9014,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_trx_mountain_climber": [
+  {
+   "file": "ex/ex_trx_mountain_climber/figure.webp",
+   "bytes": 12058,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_trx_hip_thrust": [
+  {
+   "file": "ex/ex_trx_hip_thrust/figure.webp",
+   "bytes": 10074,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_trx_single_arm_row": [
+  {
+   "file": "ex/ex_trx_single_arm_row/figure.webp",
+   "bytes": 8758,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_barbell_glute_bridge": [
+  {
+   "file": "ex/ex_barbell_glute_bridge/figure.webp",
+   "bytes": 11710,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_b_stance_hip_thrust": [
+  {
+   "file": "ex/ex_b_stance_hip_thrust/figure.webp",
+   "bytes": 11992,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_frog_pump": [
+  {
+   "file": "ex/ex_frog_pump/figure.webp",
+   "bytes": 10228,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_band_standing_abduction": [
+  {
+   "file": "ex/ex_band_standing_abduction/figure.webp",
+   "bytes": 15702,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_fire_hydrant": [
+  {
+   "file": "ex/ex_fire_hydrant/figure.webp",
+   "bytes": 12420,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_copenhagen_plank": [
+  {
+   "file": "ex/ex_copenhagen_plank/figure.webp",
+   "bytes": 11586,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_smith_calf_raise": [
+  {
+   "file": "ex/ex_smith_calf_raise/figure.webp",
+   "bytes": 15092,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_tibialis_raise": [
+  {
+   "file": "ex/ex_tibialis_raise/figure.webp",
+   "bytes": 9734,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_pogo_hops": [
+  {
+   "file": "ex/ex_pogo_hops/figure.webp",
+   "bytes": 10230,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_broad_jump": [
+  {
+   "file": "ex/ex_broad_jump/figure.webp",
+   "bytes": 11602,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_tuck_jump": [
+  {
+   "file": "ex/ex_tuck_jump/figure.webp",
+   "bytes": 7578,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_wall_ball": [
+  {
+   "file": "ex/ex_wall_ball/figure.webp",
+   "bytes": 6740,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_assisted_pull_up_machine": [
+  {
+   "file": "ex/ex_assisted_pull_up_machine/figure.webp",
+   "bytes": 8394,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_wide_grip_pull_up": [
+  {
+   "file": "ex/ex_wide_grip_pull_up/figure.webp",
+   "bytes": 8208,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_l_sit_pull_up": [
+  {
+   "file": "ex/ex_l_sit_pull_up/figure.webp",
+   "bytes": 5130,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_muscle_up": [
+  {
+   "file": "ex/ex_muscle_up/figure.webp",
+   "bytes": 6500,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_wide_grip_cable_row": [
+  {
+   "file": "ex/ex_wide_grip_cable_row/figure.webp",
+   "bytes": 18052,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_chest_supported_t_bar": [
+  {
+   "file": "ex/ex_chest_supported_t_bar/figure.webp",
+   "bytes": 13262,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_meadows_row": [
+  {
+   "file": "ex/ex_meadows_row/figure.webp",
+   "bytes": 10794,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_seal_row": [
+  {
+   "file": "ex/ex_seal_row/figure.webp",
+   "bytes": 9768,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_gorilla_row": [
+  {
+   "file": "ex/ex_gorilla_row/figure.webp",
+   "bytes": 18266,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_sumo_deadlift": [
+  {
+   "file": "ex/ex_sumo_deadlift/figure.webp",
+   "bytes": 10348,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_deficit_deadlift": [
+  {
+   "file": "ex/ex_deficit_deadlift/figure.webp",
+   "bytes": 11080,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_snatch_grip_deadlift": [
+  {
+   "file": "ex/ex_snatch_grip_deadlift/figure.webp",
+   "bytes": 11006,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_reverse_hyper": [
+  {
+   "file": "ex/ex_reverse_hyper/figure.webp",
+   "bytes": 13916,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_back_extension_machine": [
+  {
+   "file": "ex/ex_back_extension_machine/figure.webp",
+   "bytes": 10104,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_band_good_morning": [
+  {
+   "file": "ex/ex_band_good_morning/figure.webp",
+   "bytes": 14210,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_trap_bar_farmers_walk": [
+  {
+   "file": "ex/ex_trap_bar_farmers_walk/figure.webp",
+   "bytes": 10866,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_concentration_curl": [
+  {
+   "file": "ex/ex_concentration_curl/figure.webp",
+   "bytes": 17724,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_cross_body_hammer": [
+  {
+   "file": "ex/ex_cross_body_hammer/figure.webp",
+   "bytes": 12234,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_drag_curl": [
+  {
+   "file": "ex/ex_drag_curl/figure.webp",
+   "bytes": 9332,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_kb_curl": [
+  {
+   "file": "ex/ex_kb_curl/figure.webp",
+   "bytes": 11426,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_cable_wrist_curl": [
+  {
+   "file": "ex/ex_cable_wrist_curl/figure.webp",
+   "bytes": 15256,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_towel_hang": [
+  {
+   "file": "ex/ex_towel_hang/figure.webp",
+   "bytes": 9312,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_smith_squat": [
+  {
+   "file": "ex/ex_smith_squat/figure.webp",
+   "bytes": 13732,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_smith_front_squat": [
+  {
+   "file": "ex/ex_smith_front_squat/figure.webp",
+   "bytes": 12954,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_smith_bulgarian": [
+  {
+   "file": "ex/ex_smith_bulgarian/figure.webp",
+   "bytes": 13254,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_pause_squat": [
+  {
+   "file": "ex/ex_pause_squat/figure.webp",
+   "bytes": 8676,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_zercher_squat": [
+  {
+   "file": "ex/ex_zercher_squat/figure.webp",
+   "bytes": 8692,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_belt_squat": [
+  {
+   "file": "ex/ex_belt_squat/figure.webp",
+   "bytes": 13302,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_seated_leg_press": [
+  {
+   "file": "ex/ex_seated_leg_press/figure.webp",
+   "bytes": 15072,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_barbell_bulgarian": [
+  {
+   "file": "ex/ex_barbell_bulgarian/figure.webp",
+   "bytes": 9038,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_barbell_split_squat": [
+  {
+   "file": "ex/ex_barbell_split_squat/figure.webp",
+   "bytes": 9052,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_barbell_reverse_lunge": [
+  {
+   "file": "ex/ex_barbell_reverse_lunge/figure.webp",
+   "bytes": 8972,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_db_walking_lunge": [
+  {
+   "file": "ex/ex_db_walking_lunge/figure.webp",
+   "bytes": 12900,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_front_foot_elevated_split_squat": [
+  {
+   "file": "ex/ex_front_foot_elevated_split_squat/figure.webp",
+   "bytes": 12778,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_band_squat": [
+  {
+   "file": "ex/ex_band_squat/figure.webp",
+   "bytes": 14382,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_band_leg_curl": [
+  {
+   "file": "ex/ex_band_leg_curl/figure.webp",
+   "bytes": 7902,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_low_cable_fly": [
+  {
+   "file": "ex/ex_low_cable_fly/figure.webp",
+   "bytes": 14968,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_incline_hammer_curl": [
+  {
+   "file": "ex/ex_incline_hammer_curl/figure.webp",
+   "bytes": 15624,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_torso_rotation_machine": [
+  {
+   "file": "ex/ex_torso_rotation_machine/figure.webp",
+   "bytes": 9410,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_single_leg_extension": [
+  {
+   "file": "ex/ex_single_leg_extension/figure.webp",
+   "bytes": 17144,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_single_arm_db_bench": [
+  {
+   "file": "ex/ex_single_arm_db_bench/figure.webp",
+   "bytes": 16484,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_two_arm_landmine_press": [
+  {
+   "file": "ex/ex_two_arm_landmine_press/figure.webp",
+   "bytes": 11986,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_seated_barbell_press": [
+  {
+   "file": "ex/ex_seated_barbell_press/figure.webp",
+   "bytes": 13472,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_machine_pullover": [
+  {
+   "file": "ex/ex_machine_pullover/figure.webp",
+   "bytes": 10058,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_pendulum_squat": [
+  {
+   "file": "ex/ex_pendulum_squat/figure.webp",
+   "bytes": 18802,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_trx_plank": [
+  {
+   "file": "ex/ex_trx_plank/figure.webp",
+   "bytes": 8948,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_reverse_cable_curl": [
+  {
+   "file": "ex/ex_reverse_cable_curl/figure.webp",
+   "bytes": 15434,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
+  }
+ ],
+ "ex_reverse_cable_crossover": [
+  {
+   "file": "ex/ex_reverse_cable_crossover/figure.webp",
+   "bytes": 15586,
+   "w": 640,
+   "h": 640,
+   "author": "Mustafa Cihat Aykaş",
+   "license": "MIT",
+   "license_url": "https://github.com/cihataykas/talktofit-3d-exercises/blob/main/LICENSE",
+   "source": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "figure": true
   }
  ]
 }

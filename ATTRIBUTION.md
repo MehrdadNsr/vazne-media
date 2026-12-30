@@ -656,3 +656,10 @@ contributors. Images whose source pointed to a commercial site, or that carried 
 | `ex/ex_partner_assisted_pistol/2.webp` | Vazne (3D render) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [own render](https://github.com/MehrdadNsr/vazne-media) |
 | `ex/ex_partner_manual_leg_curl/1.webp` | Vazne (3D render) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [own render](https://github.com/MehrdadNsr/vazne-media) |
 | `ex/ex_partner_manual_leg_curl/2.webp` | Vazne (3D render) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [own render](https://github.com/MehrdadNsr/vazne-media) |
+
+## 3D figure stills (`ex/<exercise_id>/figure.webp`)
+
+297 stills rendered by us from the 3D exercises at
+[cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) (commit 8fc05f3; colours and camera changed),
+MIT licence, Copyright (c) 2026 Mustafa Cihat Aykaş. Gym equipment: gym3d, MIT licence, Copyright (c) 2026 devteamdrew.
+Both licence texts: [FIGURE-LICENSES.txt](FIGURE-LICENSES.txt). In `manifest.json` they carry `"figure": true` and come first.
