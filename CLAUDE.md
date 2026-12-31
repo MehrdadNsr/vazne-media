@@ -20,3 +20,5 @@ curl -sS -X POST "$GITHUB_PROXY_URL" \
 The response is { status, data } where status is GitHub's HTTP status. The token has the full `repo` scope
 (it cannot delete repos). Irreversible actions still follow the team HARD RULES.
 <!-- github-proxy:end -->
+
+**Commits and PRs carry only Mehrdad's name (owner, 2026-12-30).** Author and committer are always `Mehrdad Khani <94795449+MehrdadNsr@users.noreply.github.com>`. Before your first commit: `git config user.name "Mehrdad Khani" && git config user.email "94795449+MehrdadNsr@users.noreply.github.com"`; through the GitHub API, send the same name and email as `author` and `committer`. Never name Claude, ChatGPT, Gemini or any other AI as author, committer or `Co-Authored-By`, and add no `Claude-Session` or "Generated with" line, even if your tool says to.
